@@ -1,12 +1,12 @@
-# Deployment preparation — no resources created
+# Deployment guide — Render service + Neon Postgres
 
-The existing local `.env` and local PostgreSQL data remain in place. No public deployment or paid resource has been created.
+The existing local `.env` and local PostgreSQL data remain in place. No public deployment or paid resource has been created. The recommended no-cost demo route is a Render free Docker web service with Neon Free PostgreSQL. Neon avoids Render Free Postgres's 30-day expiry; both providers still have limits that can change. Do not use free tiers for production student records without independent backups and a reviewed privacy plan.
 
-## Free demonstration option to review before choosing
+## Expected free-tier behavior
 
-Render's free Docker web service can issue an HTTPS `onrender.com` address; a purchased domain is unnecessary. Its free services sleep after 15 minutes of inactivity and share 750 free instance hours per workspace/month. Cold starts conflict with an always-instant sidebar experience. Render free PostgreSQL expires after 30 days, so it is unsuitable as the persistent project database. [Current Render limits](https://render.com/docs/free).
+Render's free Docker web service can issue an HTTPS `onrender.com` address; a purchased domain is unnecessary. The service spins down after inactivity and has monthly free-instance limits, so the first request after a quiet period can be slow. [Current Render limits](https://render.com/docs/free).
 
-Neon is a separate possible managed PostgreSQL provider. Its October 2026 announcement gives 1 GB per free project, with compute/transfer quotas and limited restore history; verify the dashboard's current allowances before creating anything. Free tiers do not provide unlimited compute, production backups or an availability guarantee. [Neon free storage announcement](https://neon.com/blog/neon-free-plan-1-gb-per-project), [plans](https://neon.com/docs/introduction/plans).
+Neon's current Free plan advertises up to 1 GB per project and compute that scales to zero, subject to project quotas. Verify the dashboard's current allowances before creating a project. Free tiers do not provide unlimited compute, production backups or an availability guarantee. [Neon Free plan details](https://neon.com/faqs), [current plans](https://neon.com/pricing).
 
 Gemini and optional Adzuna quotas/billing are independent; keep developer keys backend-only and daily limits enabled. No SMTP is needed for Google-only login. No student needs API keys or a Cloud project. App-store distribution and any paid hosting are separate choices requiring your approval.
 
@@ -18,11 +18,11 @@ Gemini and optional Adzuna quotas/billing are independent; keep developer keys b
 - `deploy/compose.production.yaml` and Caddyfile: optional future self-hosted deployment; no public PostgreSQL port. This route requires a domain/server and is **not** the free provider-URL route.
 - `/health`: process/database status; `/ready`: 503 until PostgreSQL and all schema tables are ready. Configure the host readiness check to `/ready`.
 
-## Manual steps after approving a provider
+## Setup sequence
 
-1. Create the selected free database; retain its TLS connection string privately. Use `postgresql+psycopg://...?...sslmode=require`. Do not expose a local PostgreSQL port to the internet.
+1. Create a Neon Free PostgreSQL project and retain its TLS connection string privately. Use `postgresql+psycopg://...?...sslmode=require`. Do not expose a local PostgreSQL port to the internet.
 2. Run migrations against that **new** target database from a trusted terminal with `DATABASE_URL` set in that process: `python -m alembic upgrade head`. Do not replace the working local `.env`. Migrations do not migrate local student records to hosting automatically.
-3. Create the Docker web service from the repo. Set DATABASE_URL, DB_CREATE_TABLES=false, Google variables, CORS_ORIGINS, and optional Gemini variables as provider secrets. Set CORS to the exact release `chrome-extension://ID` and hosted preview origin. No wildcard credentialed CORS.
+3. Create the Render Docker web service from this repository's Blueprint. Set `DATABASE_URL`, `DB_CREATE_TABLES=false`, and the exact `CORS_ORIGINS` in provider settings. Never use wildcard credentialed CORS. Google sign-in remains disabled until its Web OAuth client and exact extension redirect are configured; add `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, and `GOOGLE_REDIRECT_URIS` as backend secrets later. Optional Gemini variables are also backend-only.
 4. Deploy, then check `/health` and `/ready` on the issued HTTPS URL. The blueprint intentionally requires explicit migration completion first.
 5. Create a **separate release copy** of `extension`. In that copy, set `extension/shared/config.js` apiBaseUrl to the provider HTTPS origin and add `https://YOUR_SERVICE.onrender.com/*` to manifest host permissions. Keep the current local extension unchanged. All main sidebar/account/service-worker clients read this public configuration. Review any optional older options-page tools before release.
 6. Configure the release Chrome ID's exact Google redirect and backend CORS; complete the two-Google-account tests in `google-only-setup.md`. Test real extension → HTTPS backend, resume upload, account restore and logout.

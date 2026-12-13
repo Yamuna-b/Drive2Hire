@@ -7,15 +7,10 @@ services:
     envVars:
       - key: DATABASE_URL
         sync: false
-      - key: GOOGLE_CLIENT_ID
-        sync: false
-      - key: GOOGLE_CLIENT_SECRET
-        sync: false
-      - key: GOOGLE_REDIRECT_URIS
-        sync: false
       - key: CORS_ORIGINS
         sync: false
       - key: DB_CREATE_TABLES
         value: 'false'
+# Google sign-in stays disabled until a backend-only OAuth client is configured.
 # Before starting this service, run `alembic upgrade head` against the target
 # database from a trusted local shell. No database resource is created here.
