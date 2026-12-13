@@ -1,0 +1,7 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+let active='Job',consent=true,url='https://example.invalid/jobs/1',calls=0;
+const values={};
+const context=vm.createContext({console,Set,Date,AbortSignal,setTimeout,clearTimeout,globalThis:{},Drive2Hire:{},document:{querySelector:s=>s==='dialog[open]'?null:{dataset:{tab:active}},addEventListener:()=>{}},chrome:{storage:{local:{get:async()=>({profile:{signedIn:true},analysisConsent:consent})},session:{get:async()=>values,set:async v=>Object.assign(values,v)}},tabs:{query:async()=>[{id:1,url,status:'complete'}]}}});
+vm.runInContext(fs.readFileSync('extension/side_panel/guided-analysis.js','utf8'),context);
+context.Drive2Hire.analyseWithInterview=async()=>{calls++;};
+(async()=>{await context.Drive2Hire.autoAnalyseJobPage();await context.Drive2Hire.autoAnalyseJobPage();assert.equal(calls,1,'Only one automatic interview per page');active='Home';url='https://example.invalid/jobs/2';await context.Drive2Hire.autoAnalyseJobPage();assert.equal(calls,1,'No automatic job flow on Home');active='Job';await context.Drive2Hire.autoAnalyseJobPage();assert.equal(calls,2,'New job gets a new interview');consent=false;url='https://example.invalid/jobs/3';await context.Drive2Hire.autoAnalyseJobPage();assert.equal(calls,2,'Consent is required');console.log('4 automatic job-flow checks passed');})().catch(e=>{console.error(e);process.exitCode=1;});

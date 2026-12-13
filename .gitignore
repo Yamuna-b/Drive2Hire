@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+!deploy/.env.production.example
+.venv/
+.venv-run/
+.runtime-test-packages/
+.runtime-run-packages/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tmp/
+*.log
+
+# Restricted research data: never commit participant or annotator records.
+evaluation/study-local/
+
+# Generated build and review artifacts (the final reports remain tracked).
+output/Drive2Hire-extension-*.zip
+output/Drive2Hire_6pages_source.zip
+output/extension-package-check/
+output/package-negative-fixture-*/
+output/paper-six-page/
+output/startup-manual-tour.png
+output/job-recoverable-error.png
+output/revisions/~$*.docx

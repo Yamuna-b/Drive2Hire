@@ -1,0 +1,625 @@
+[
+  {
+    "case": "No evidence",
+    "label": "Missing",
+    "result": {
+      "priority_method": {
+        "formula": "100 \u00d7 (0.40 requirement + 0.20 frequency + 0.15 role relevance + 0.25 evidence/assessment gap); supported skills \u00d7 0.35",
+        "frequency_cap": 5,
+        "scope": "Preparation priority, not hiring probability or verified competence."
+      },
+      "assessment": null,
+      "score": 0,
+      "score_defined": true,
+      "score_kind": "heuristic_evidence_coverage",
+      "score_components": {
+        "supported": 0,
+        "partially_supported": 0,
+        "requirements": 1,
+        "unverified_credit": 0
+      },
+      "formula": "100 \u00d7 (Supported + 0.5 \u00d7 Partially Supported) / unique requirements; 0, 0, 1. Undefined when no requirements are extracted; numeric zero is retained only for compatibility.",
+      "findings": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "missing",
+          "candidate_status": "Missing",
+          "evidence": [],
+          "priority": "High",
+          "explanation": "No profile, resume, project, or GitHub evidence found for this skill.",
+          "action": "Learn Python basics \u2014 required in current JD.",
+          "priority_score": 84.0,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0,
+            "assessment_fraction": null,
+            "gap": 1
+          }
+        }
+      ],
+      "matched": [],
+      "missing_required": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "missing",
+          "candidate_status": "Missing",
+          "evidence": [],
+          "priority": "High",
+          "explanation": "No profile, resume, project, or GitHub evidence found for this skill.",
+          "action": "Learn Python basics \u2014 required in current JD.",
+          "priority_score": 84.0,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0,
+            "assessment_fraction": null,
+            "gap": 1
+          }
+        }
+      ],
+      "missing_skills": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "candidate_status": "Missing"
+        }
+      ],
+      "weak_evidence": [],
+      "priority_actions": [
+        {
+          "priority": "High",
+          "text": "'Python' (programming language) is required for this role but not supported in your profile or resume (status: Missing). Build a hands-on project or add practical experience with Python to your resume.",
+          "time": "3-5 days",
+          "skill": "Python",
+          "kind": "missing",
+          "priority_score": 84.0
+        }
+      ],
+      "generated_at": "2026-11-01T14:23:54.344445+00:00"
+    }
+  },
+  {
+    "case": "Profile only",
+    "label": "Partially Supported",
+    "result": {
+      "priority_method": {
+        "formula": "100 \u00d7 (0.40 requirement + 0.20 frequency + 0.15 role relevance + 0.25 evidence/assessment gap); supported skills \u00d7 0.35",
+        "frequency_cap": 5,
+        "scope": "Preparation priority, not hiring probability or verified competence."
+      },
+      "assessment": null,
+      "score": 50,
+      "score_defined": true,
+      "score_kind": "heuristic_evidence_coverage",
+      "score_components": {
+        "supported": 0,
+        "partially_supported": 1,
+        "requirements": 1,
+        "unverified_credit": 0
+      },
+      "formula": "100 \u00d7 (Supported + 0.5 \u00d7 Partially Supported) / unique requirements; 0, 1, 1. Undefined when no requirements are extracted; numeric zero is retained only for compatibility.",
+      "findings": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "weak",
+          "candidate_status": "Partially Supported",
+          "evidence": [
+            "manually added profile skill"
+          ],
+          "priority": "High",
+          "explanation": "Evidence found on candidate side: manually added profile skill.",
+          "action": "Add concrete project or coding proof for Python.",
+          "priority_score": 81.5,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0.1,
+            "assessment_fraction": null,
+            "gap": 0.9
+          }
+        }
+      ],
+      "matched": [],
+      "missing_required": [],
+      "missing_skills": [],
+      "weak_evidence": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "weak",
+          "candidate_status": "Partially Supported",
+          "evidence": [
+            "manually added profile skill"
+          ],
+          "priority": "High",
+          "explanation": "Evidence found on candidate side: manually added profile skill.",
+          "action": "Add concrete project or coding proof for Python.",
+          "priority_score": 81.5,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0.1,
+            "assessment_fraction": null,
+            "gap": 0.9
+          }
+        }
+      ],
+      "priority_actions": [
+        {
+          "priority": "High",
+          "text": "Evidence for 'Python' is limited to manually added profile skill (status: Partially Supported). Add a project or public repository demonstrating Python in practice.",
+          "time": "2-4 days",
+          "skill": "Python",
+          "kind": "weak",
+          "priority_score": 81.5
+        }
+      ],
+      "generated_at": "2026-11-01T14:23:54.344445+00:00"
+    }
+  },
+  {
+    "case": "Resume only",
+    "label": "Partially Supported",
+    "result": {
+      "priority_method": {
+        "formula": "100 \u00d7 (0.40 requirement + 0.20 frequency + 0.15 role relevance + 0.25 evidence/assessment gap); supported skills \u00d7 0.35",
+        "frequency_cap": 5,
+        "scope": "Preparation priority, not hiring probability or verified competence."
+      },
+      "assessment": null,
+      "score": 50,
+      "score_defined": true,
+      "score_kind": "heuristic_evidence_coverage",
+      "score_components": {
+        "supported": 0,
+        "partially_supported": 1,
+        "requirements": 1,
+        "unverified_credit": 0
+      },
+      "formula": "100 \u00d7 (Supported + 0.5 \u00d7 Partially Supported) / unique requirements; 0, 1, 1. Undefined when no requirements are extracted; numeric zero is retained only for compatibility.",
+      "findings": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "weak",
+          "candidate_status": "Partially Supported",
+          "evidence": [
+            "resume"
+          ],
+          "priority": "High",
+          "explanation": "Evidence found on candidate side: resume.",
+          "action": "Add concrete project or coding proof for Python.",
+          "priority_score": 80.3,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0.15,
+            "assessment_fraction": null,
+            "gap": 0.85
+          }
+        }
+      ],
+      "matched": [],
+      "missing_required": [],
+      "missing_skills": [],
+      "weak_evidence": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "weak",
+          "candidate_status": "Partially Supported",
+          "evidence": [
+            "resume"
+          ],
+          "priority": "High",
+          "explanation": "Evidence found on candidate side: resume.",
+          "action": "Add concrete project or coding proof for Python.",
+          "priority_score": 80.3,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0.15,
+            "assessment_fraction": null,
+            "gap": 0.85
+          }
+        }
+      ],
+      "priority_actions": [
+        {
+          "priority": "High",
+          "text": "Evidence for 'Python' is limited to resume (status: Partially Supported). Add a project or public repository demonstrating Python in practice.",
+          "time": "2-4 days",
+          "skill": "Python",
+          "kind": "weak",
+          "priority_score": 80.3
+        }
+      ],
+      "generated_at": "2026-11-01T14:23:54.345446+00:00"
+    }
+  },
+  {
+    "case": "Written example only",
+    "label": "Unverified",
+    "result": {
+      "priority_method": {
+        "formula": "100 \u00d7 (0.40 requirement + 0.20 frequency + 0.15 role relevance + 0.25 evidence/assessment gap); supported skills \u00d7 0.35",
+        "frequency_cap": 5,
+        "scope": "Preparation priority, not hiring probability or verified competence."
+      },
+      "assessment": null,
+      "score": 0,
+      "score_defined": true,
+      "score_kind": "heuristic_evidence_coverage",
+      "score_components": {
+        "supported": 0,
+        "partially_supported": 0,
+        "requirements": 1,
+        "unverified_credit": 0
+      },
+      "formula": "100 \u00d7 (Supported + 0.5 \u00d7 Partially Supported) / unique requirements; 0, 0, 1. Undefined when no requirements are extracted; numeric zero is retained only for compatibility.",
+      "findings": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "weak",
+          "candidate_status": "Unverified",
+          "evidence": [
+            "self-reported interview example"
+          ],
+          "priority": "High",
+          "explanation": "Evidence found on candidate side: self-reported interview example.",
+          "action": "Add concrete project or coding proof for Python.",
+          "priority_score": 84.0,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0,
+            "assessment_fraction": null,
+            "gap": 1
+          }
+        }
+      ],
+      "matched": [],
+      "missing_required": [],
+      "missing_skills": [],
+      "weak_evidence": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "weak",
+          "candidate_status": "Unverified",
+          "evidence": [
+            "self-reported interview example"
+          ],
+          "priority": "High",
+          "explanation": "Evidence found on candidate side: self-reported interview example.",
+          "action": "Add concrete project or coding proof for Python.",
+          "priority_score": 84.0,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0,
+            "assessment_fraction": null,
+            "gap": 1
+          }
+        }
+      ],
+      "priority_actions": [
+        {
+          "priority": "High",
+          "text": "Evidence for 'Python' is limited to self-reported interview example (status: Partially Supported). Add a project or public repository demonstrating Python in practice.",
+          "time": "2-4 days",
+          "skill": "Python",
+          "kind": "weak",
+          "priority_score": 84.0
+        }
+      ],
+      "generated_at": "2026-11-01T14:23:54.345446+00:00"
+    }
+  },
+  {
+    "case": "Profile and GitHub",
+    "label": "Supported",
+    "result": {
+      "priority_method": {
+        "formula": "100 \u00d7 (0.40 requirement + 0.20 frequency + 0.15 role relevance + 0.25 evidence/assessment gap); supported skills \u00d7 0.35",
+        "frequency_cap": 5,
+        "scope": "Preparation priority, not hiring probability or verified competence."
+      },
+      "assessment": null,
+      "score": 100,
+      "score_defined": true,
+      "score_kind": "heuristic_evidence_coverage",
+      "score_components": {
+        "supported": 1,
+        "partially_supported": 0,
+        "requirements": 1,
+        "unverified_credit": 0
+      },
+      "formula": "100 \u00d7 (Supported + 0.5 \u00d7 Partially Supported) / unique requirements; 1, 0, 1. Undefined when no requirements are extracted; numeric zero is retained only for compatibility.",
+      "findings": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "matched",
+          "candidate_status": "Supported",
+          "evidence": [
+            "GitHub repositories",
+            "manually added profile skill"
+          ],
+          "priority": "Low",
+          "explanation": "Evidence found on candidate side: GitHub repositories, manually added profile skill.",
+          "action": "Highlight your Python experience for this role.",
+          "priority_score": 23.7,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0.65,
+            "assessment_fraction": null,
+            "gap": 0.35
+          }
+        }
+      ],
+      "matched": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "matched",
+          "candidate_status": "Supported",
+          "evidence": [
+            "GitHub repositories",
+            "manually added profile skill"
+          ],
+          "priority": "Low",
+          "explanation": "Evidence found on candidate side: GitHub repositories, manually added profile skill.",
+          "action": "Highlight your Python experience for this role.",
+          "priority_score": 23.7,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0.65,
+            "assessment_fraction": null,
+            "gap": 0.35
+          }
+        }
+      ],
+      "missing_required": [],
+      "missing_skills": [],
+      "weak_evidence": [],
+      "priority_actions": [
+        {
+          "priority": "Low",
+          "text": "Your profile covers the extracted skills; review the responsibilities as well.",
+          "time": "1 day",
+          "skill": null,
+          "kind": "none"
+        }
+      ],
+      "generated_at": "2026-11-01T14:23:54.346445+00:00"
+    }
+  },
+  {
+    "case": "Weak level with GitHub",
+    "label": "Partially Supported",
+    "result": {
+      "priority_method": {
+        "formula": "100 \u00d7 (0.40 requirement + 0.20 frequency + 0.15 role relevance + 0.25 evidence/assessment gap); supported skills \u00d7 0.35",
+        "frequency_cap": 5,
+        "scope": "Preparation priority, not hiring probability or verified competence."
+      },
+      "assessment": null,
+      "score": 50,
+      "score_defined": true,
+      "score_kind": "heuristic_evidence_coverage",
+      "score_components": {
+        "supported": 0,
+        "partially_supported": 1,
+        "requirements": 1,
+        "unverified_credit": 0
+      },
+      "formula": "100 \u00d7 (Supported + 0.5 \u00d7 Partially Supported) / unique requirements; 0, 1, 1. Undefined when no requirements are extracted; numeric zero is retained only for compatibility.",
+      "findings": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "weak",
+          "candidate_status": "Partially Supported",
+          "evidence": [
+            "GitHub repositories",
+            "manually added profile skill"
+          ],
+          "priority": "Medium",
+          "explanation": "Evidence found on candidate side: GitHub repositories, manually added profile skill.",
+          "action": "Add concrete project or coding proof for Python.",
+          "priority_score": 67.8,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0.65,
+            "assessment_fraction": null,
+            "gap": 0.35
+          }
+        }
+      ],
+      "matched": [],
+      "missing_required": [],
+      "missing_skills": [],
+      "weak_evidence": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "weak",
+          "candidate_status": "Partially Supported",
+          "evidence": [
+            "GitHub repositories",
+            "manually added profile skill"
+          ],
+          "priority": "Medium",
+          "explanation": "Evidence found on candidate side: GitHub repositories, manually added profile skill.",
+          "action": "Add concrete project or coding proof for Python.",
+          "priority_score": 67.8,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0.65,
+            "assessment_fraction": null,
+            "gap": 0.35
+          }
+        }
+      ],
+      "priority_actions": [
+        {
+          "priority": "Medium",
+          "text": "Evidence for 'Python' is limited to GitHub repositories, manually added profile skill (status: Partially Supported). Add a project or public repository demonstrating Python in practice.",
+          "time": "2-4 days",
+          "skill": "Python",
+          "kind": "weak",
+          "priority_score": 67.8
+        }
+      ],
+      "generated_at": "2026-11-01T14:23:54.346445+00:00"
+    }
+  },
+  {
+    "case": "Explicit no familiarity",
+    "label": "Unverified",
+    "result": {
+      "priority_method": {
+        "formula": "100 \u00d7 (0.40 requirement + 0.20 frequency + 0.15 role relevance + 0.25 evidence/assessment gap); supported skills \u00d7 0.35",
+        "frequency_cap": 5,
+        "scope": "Preparation priority, not hiring probability or verified competence."
+      },
+      "assessment": null,
+      "score": 0,
+      "score_defined": true,
+      "score_kind": "heuristic_evidence_coverage",
+      "score_components": {
+        "supported": 0,
+        "partially_supported": 0,
+        "requirements": 1,
+        "unverified_credit": 0
+      },
+      "formula": "100 \u00d7 (Supported + 0.5 \u00d7 Partially Supported) / unique requirements; 0, 0, 1. Undefined when no requirements are extracted; numeric zero is retained only for compatibility.",
+      "findings": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "missing",
+          "candidate_status": "Unverified",
+          "evidence": [],
+          "priority": "High",
+          "explanation": "No profile, resume, project, or GitHub evidence found for this skill.",
+          "action": "Learn Python basics \u2014 required in current JD.",
+          "priority_score": 84.0,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0,
+            "assessment_fraction": null,
+            "gap": 1
+          }
+        }
+      ],
+      "matched": [],
+      "missing_required": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "skill_type": "programming language",
+          "evidence_phrase": "",
+          "status": "missing",
+          "candidate_status": "Unverified",
+          "evidence": [],
+          "priority": "High",
+          "explanation": "No profile, resume, project, or GitHub evidence found for this skill.",
+          "action": "Learn Python basics \u2014 required in current JD.",
+          "priority_score": 84.0,
+          "priority_components": {
+            "requirement": 1.0,
+            "mention_count": 1,
+            "frequency": 0.2,
+            "role_relevance": 1.0,
+            "evidence_strength": 0,
+            "assessment_fraction": null,
+            "gap": 1
+          }
+        }
+      ],
+      "missing_skills": [
+        {
+          "skill": "Python",
+          "category": "required",
+          "candidate_status": "Unverified"
+        }
+      ],
+      "weak_evidence": [],
+      "priority_actions": [
+        {
+          "priority": "High",
+          "text": "'Python' (programming language) is required for this role but not supported in your profile or resume (status: Missing). Build a hands-on project or add practical experience with Python to your resume.",
+          "time": "3-5 days",
+          "skill": "Python",
+          "kind": "missing",
+          "priority_score": 84.0
+        }
+      ],
+      "generated_at": "2026-11-01T14:23:54.346445+00:00"
+    }
+  }
+]

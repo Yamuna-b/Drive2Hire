@@ -1,0 +1,15 @@
+{
+  "measured_date_local": "2026-10-16",
+  "timezone": "Asia/Calcutta",
+  "git_base_commit": "b8ec8cccc400c8c9c8d59f8db0bffda50d183091",
+  "working_tree": "uncommitted changes; base commit alone does not identify measured source",
+  "analyzer_version": "2026-10-09-skills-v9",
+  "database": "PostgreSQL 18.3 configured; analysis route makes no DB query",
+  "model_provider": null,
+  "network": "IPv4 loopback, single sequential client",
+  "modules_sha256": {
+    "backend\\routers\\job.py": "5d005c4a4c4347a73181356e38ca539dd8a68f7a0135c9e8e5a526c51da67014",
+    "backend\\services\\jd_parser.py": "780abd8fb01535714eff483b609f382a493f7c566d3c54353133074ac54e6f1d",
+    "backend\\services\\skill_matcher.py": "a6ad31b8ea4807a702b124be948e947c62021a4e13d0a6b7934c2fd6950b6327"
+  }
+}

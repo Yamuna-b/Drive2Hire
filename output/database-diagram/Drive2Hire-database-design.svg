@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1300" viewBox="0 0 1700 1300">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="58" text-anchor="start" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#611b4b">Drive2Hire — Core Database Design</text>
+<text x="70" y="91" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#596478">Implemented relational tables and account-scoped JSON storage</text>
+<text x="70" y="132" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#611b4b">ACCOUNT &amp; EVIDENCE STATE</text>
+<text x="650" y="132" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#611b4b">APPLICATION PREPARATION &amp; TRACKING</text>
+<text x="1210" y="132" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#611b4b">DISCOVERY &amp; SUBMISSION GUARDS</text>
+<rect x="70" y="165" width="420" height="178" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="70" y="165" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="88" y="196" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">users</text>
+<text x="86" y="241" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK</text>
+<text x="153" y="241" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">id</text>
+<text x="472" y="241" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<text x="86" y="270" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="153" y="270" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">name</text>
+<text x="472" y="270" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="86" y="299" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">UQ</text>
+<text x="153" y="299" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">email</text>
+<text x="472" y="299" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="86" y="328" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="153" y="328" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">created_at</text>
+<text x="472" y="328" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp?</text>
+<rect x="70" y="445" width="420" height="120" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="70" y="445" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="88" y="476" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">google_identities</text>
+<text x="86" y="521" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK</text>
+<text x="153" y="521" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">subject</text>
+<text x="472" y="521" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="86" y="550" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">FK/UQ</text>
+<text x="153" y="550" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">user_id</text>
+<text x="472" y="550" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<rect x="70" y="635" width="420" height="149" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="70" y="635" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="88" y="666" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">auth_sessions</text>
+<text x="86" y="711" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK</text>
+<text x="153" y="711" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">token_hash</text>
+<text x="472" y="711" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="86" y="740" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">FK</text>
+<text x="153" y="740" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">user_id</text>
+<text x="472" y="740" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<text x="86" y="769" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="153" y="769" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">expires_at</text>
+<text x="472" y="769" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp</text>
+<rect x="70" y="855" width="420" height="149" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="70" y="855" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="88" y="886" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">user_state</text>
+<text x="86" y="931" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK/FK</text>
+<text x="153" y="931" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">user_id</text>
+<text x="472" y="931" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<text x="86" y="960" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="153" y="960" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">data</text>
+<text x="472" y="960" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">JSON</text>
+<text x="86" y="989" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="153" y="989" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">version</text>
+<text x="472" y="989" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<rect x="650" y="165" width="420" height="294" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="650" y="165" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="668" y="196" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">application_packages</text>
+<text x="666" y="241" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK</text>
+<text x="733" y="241" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">id</text>
+<text x="1052" y="241" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="666" y="270" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">FK</text>
+<text x="733" y="270" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">user_id</text>
+<text x="1052" y="270" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<text x="666" y="299" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="299" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">packet</text>
+<text x="1052" y="299" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">JSON</text>
+<text x="666" y="328" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="328" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">content_hash</text>
+<text x="1052" y="328" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="666" y="357" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="357" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">status</text>
+<text x="1052" y="357" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="666" y="386" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="386" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">approved_hash</text>
+<text x="1052" y="386" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String?</text>
+<text x="666" y="415" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="415" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">approved_until</text>
+<text x="1052" y="415" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp?</text>
+<text x="666" y="444" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="444" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">confirmation</text>
+<text x="1052" y="444" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">JSON?</text>
+<rect x="650" y="620" width="420" height="497" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="650" y="620" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="668" y="651" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">applications</text>
+<text x="666" y="696" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK</text>
+<text x="733" y="696" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">id</text>
+<text x="1052" y="696" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<text x="666" y="725" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">FK</text>
+<text x="733" y="725" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">user_id</text>
+<text x="1052" y="725" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<text x="666" y="754" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="754" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">company</text>
+<text x="1052" y="754" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="666" y="783" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="783" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">job_title</text>
+<text x="1052" y="783" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="666" y="812" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="812" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">jd_url</text>
+<text x="1052" y="812" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String?</text>
+<text x="666" y="841" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="841" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">status</text>
+<text x="1052" y="841" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String?</text>
+<text x="666" y="870" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="870" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">application_date</text>
+<text x="1052" y="870" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp?</text>
+<text x="666" y="899" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="899" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">follow_up_date</text>
+<text x="1052" y="899" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp?</text>
+<text x="666" y="928" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="928" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">interview_date</text>
+<text x="1052" y="928" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp?</text>
+<text x="666" y="957" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="957" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">match_score</text>
+<text x="1052" y="957" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer?</text>
+<text x="666" y="986" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="986" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">extracted_jd</text>
+<text x="1052" y="986" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">JSON?</text>
+<text x="666" y="1015" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="1015" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">required_skills</text>
+<text x="1052" y="1015" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">JSON?</text>
+<text x="666" y="1044" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="1044" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">notes</text>
+<text x="1052" y="1044" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String?</text>
+<text x="666" y="1073" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="1073" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">created_at</text>
+<text x="1052" y="1073" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp?</text>
+<text x="666" y="1102" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="733" y="1102" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">last_updated</text>
+<text x="1052" y="1102" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp?</text>
+<rect x="1210" y="165" width="420" height="120" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="1210" y="165" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="1228" y="196" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">employer_submissions</text>
+<text x="1226" y="241" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK</text>
+<text x="1293" y="241" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">key</text>
+<text x="1612" y="241" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="1226" y="270" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">FK</text>
+<text x="1293" y="270" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">package_id</text>
+<text x="1612" y="270" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<rect x="1210" y="500" width="420" height="236" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="1210" y="500" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="1228" y="531" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">opportunity_sources</text>
+<text x="1226" y="576" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK</text>
+<text x="1293" y="576" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">id</text>
+<text x="1612" y="576" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="1226" y="605" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="605" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">provider</text>
+<text x="1612" y="605" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="1226" y="634" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="634" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">board</text>
+<text x="1612" y="634" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="1226" y="663" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="663" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">next_due</text>
+<text x="1612" y="663" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp</text>
+<text x="1226" y="692" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="692" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">last_success</text>
+<text x="1612" y="692" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp?</text>
+<text x="1226" y="721" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="721" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">failures</text>
+<text x="1612" y="721" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Integer</text>
+<rect x="1210" y="875" width="420" height="265" rx="10" fill="white" stroke="#d8dce5" stroke-width="1.2"/>
+<rect x="1210" y="875" width="420" height="47" rx="8" fill="#611b4b" stroke="#611b4b" stroke-width="1.2"/>
+<text x="1228" y="906" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="white">indexed_opportunities</text>
+<text x="1226" y="951" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">PK</text>
+<text x="1293" y="951" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">key</text>
+<text x="1612" y="951" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="1226" y="980" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b">IDX</text>
+<text x="1293" y="980" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">source_id</text>
+<text x="1612" y="980" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="1226" y="1009" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="1009" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">facts</text>
+<text x="1612" y="1009" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">JSON</text>
+<text x="1226" y="1038" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="1038" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">revision</text>
+<text x="1612" y="1038" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">String</text>
+<text x="1226" y="1067" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="1067" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">first_seen</text>
+<text x="1612" y="1067" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp</text>
+<text x="1226" y="1096" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="1096" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">last_checked</text>
+<text x="1612" y="1096" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Timestamp</text>
+<text x="1226" y="1125" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#611b4b"></text>
+<text x="1293" y="1125" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#253047">active</text>
+<text x="1612" y="1125" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">Boolean</text>
+<polyline points="490,260 570,260 650,260" fill="none" stroke="#611b4b" stroke-width="2"/>
+<polyline points="570,260 570,935" fill="none" stroke="#611b4b" stroke-width="2"/>
+<polyline points="570,505 490,505" fill="none" stroke="#611b4b" stroke-width="2"/>
+<text x="496" y="495" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">0..1</text>
+<polyline points="570,710 490,710" fill="none" stroke="#611b4b" stroke-width="2"/>
+<text x="496" y="700" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">0..*</text>
+<polyline points="570,930 490,930" fill="none" stroke="#611b4b" stroke-width="2"/>
+<text x="496" y="920" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">0..1</text>
+<polyline points="570,790 650,790" fill="none" stroke="#611b4b" stroke-width="2"/>
+<text x="597" y="777" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">0..*</text>
+<text x="505" y="245" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">1</text>
+<text x="598" y="247" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">0..*</text>
+<polyline points="1070,235 1210,235" fill="none" stroke="#611b4b" stroke-width="2"/>
+<text x="1088" y="222" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">1</text>
+<text x="1160" y="222" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">0..*</text>
+<polyline points="1420,736 1420,770" fill="none" stroke="#611b4b" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="1420,836 1420,875" fill="none" stroke="#611b4b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1434" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">1</text>
+<text x="1434" y="863" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#253047">0..*</text>
+<text x="1410" y="792" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">source_id association</text>
+<text x="1410" y="813" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596478">No declared database FK</text>
+<rect x="70" y="1060" width="420" height="106" rx="10" fill="#faf9fc" stroke="#d8dce5" stroke-width="1.2"/>
+<text x="86" y="1089" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#596478">data JSON: profile facts, skills, projects,</text>
+<text x="86" y="1115" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#596478">coding summaries, responses and preferences.</text>
+<text x="86" y="1141" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#596478">These are JSON contents, not separate tables.</text>
+<rect x="1210" y="320" width="420" height="122" rx="10" fill="#faf9fc" stroke="#d8dce5" stroke-width="1.2"/>
+<text x="1226" y="350" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596478">key identifies user + employer board + job.</text>
+<text x="1226" y="377" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596478">Prevents a second provider submission,</text>
+<text x="1226" y="404" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596478">including when the first outcome is uncertain.</text>
+<polyline points="70,1210 130,1210" fill="none" stroke="#611b4b" stroke-width="2"/>
+<text x="143" y="1216" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#253047">Declared foreign key</text>
+<polyline points="430,1210 490,1210" fill="none" stroke="#611b4b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="503" y="1216" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#253047">Logical association</text>
+<text x="790" y="1216" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596478">PK primary key   FK foreign key   UQ unique   IDX indexed   ? nullable</text>
+<text x="70" y="1250" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#596478">Core operational schema; auxiliary and developer-only tables omitted. Job references inside packet JSON are not relational foreign keys.</text>
+<text x="70" y="1277" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#596478">Account passwords are not collected for Google login. Drive2Hire session tokens are stored as hashes.</text>
+</svg>

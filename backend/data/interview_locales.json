@@ -1,0 +1,1170 @@
+{
+  "Tamil": {
+    "python-mutable": {
+      "id": "python-mutable",
+      "question": "Python செயல்பாட்டின் இயல்புநிலை மதிப்பாக மாற்றக்கூடிய பட்டியலை ஏன் தவிர்க்க வேண்டும்?",
+      "options": [
+        "ஒரே பட்டியல் பல அழைப்புகளில் மீண்டும் பயன்படுத்தப்படலாம்",
+        "பட்டியல்களைச் செயல்பாட்டிற்கு அனுப்ப முடியாது",
+        "பட்டியல்களை மாற்ற முடியாது"
+      ],
+      "explanation": "இயல்புநிலை மதிப்புகள் செயல்பாடு வரையறுக்கப்படும் போது ஒருமுறை கணக்கிடப்படுகின்றன. None பயன்படுத்தி உள்ளே புதிய பட்டியலை உருவாக்கவும்."
+    },
+    "sql-parameter": {
+      "id": "sql-parameter",
+      "question": "நம்பகமற்ற உள்ளீட்டை SQL வினவலில் எவ்வாறு சேர்க்க வேண்டும்?",
+      "options": [
+        "உள்ளீட்டை நேரடியாக இணைக்கவும்",
+        "பிணைக்கப்பட்ட அளவுருக்களைப் பயன்படுத்தவும்",
+        "உள்ளீட்டிலிருந்து இடைவெளிகளை நீக்கவும்"
+      ],
+      "explanation": "Bound parameters தரவை SQL கட்டளைகளிலிருந்து பிரிக்கின்றன. உள்ளீட்டை நேரடியாக இணைக்க வேண்டாம்."
+    },
+    "git-merge": {
+      "id": "git-merge",
+      "question": "Merge conflict தீர்ப்பதன் நோக்கம் என்ன?",
+      "options": [
+        "இரு கிளைகளையும் அழிப்பது",
+        "முரண்படும் மாற்றங்களைச் சரிசெய்து commit செய்வது",
+        "தொலை commit-களைத் தானாக நீக்குவது"
+      ],
+      "explanation": "முரண்பாடுகளை ஆய்வு செய்து தேவையான மாற்றங்களை இணைத்து stage செய்த பின் merge-ஐ முடிக்கவும்."
+    },
+    "api-idempotent": {
+      "id": "api-idempotent",
+      "question": "Idempotent செயல்பாடு எதை உறுதி செய்கிறது?",
+      "options": [
+        "ஒவ்வொரு பதிலும் ஒரே மாதிரியாக இருக்கும்",
+        "மீண்டும் அனுப்பினாலும் ஒருமுறை செய்த அதே நோக்கமுடைய விளைவு ஏற்படும்",
+        "எந்தப் பிழையும் வராது"
+      ],
+      "explanation": "Idempotence என்பது சேவையகத்தில் ஏற்படும் நோக்கமுடைய விளைவைப் பற்றியது; பதில்கள் ஒரே மாதிரியாக இருக்க வேண்டியதில்லை."
+    },
+    "docker-image": {
+      "id": "docker-image",
+      "question": "Container என்பது image-இலிருந்து எவ்வாறு வேறுபடுகிறது?",
+      "options": [
+        "Container என்பது image-இலிருந்து உருவாக்கப்பட்ட இயங்கும் அல்லது நிறுத்தப்பட்ட instance",
+        "Image என்பது இயங்கும் process",
+        "இரண்டும் ஒன்றே"
+      ],
+      "explanation": "Image கோப்பமைப்பு மற்றும் அமைப்புகளைப் பொதியாகக் கொண்டது. Container அதை இயக்கநிலைத் தகவலுடன் பயன்படுத்துகிறது."
+    },
+    "javascript-async": {
+      "id": "javascript-async",
+      "question": "Async செயல்பாட்டில் Promise-ஐ await செய்வது என்ன செய்கிறது?",
+      "options": [
+        "உலாவியின் அனைத்து thread-களையும் தடுக்கிறது",
+        "Promise முடியும் வரை அந்தச் செயல்பாட்டை இடைநிறுத்துகிறது",
+        "அனைத்து rejection-களையும் வெற்றியாக மாற்றுகிறது"
+      ],
+      "explanation": "Await அந்த async செயல்பாட்டை இடைநிறுத்துகிறது. Rejection பிழையாக எழும்; try/catch மூலம் கையாளலாம்."
+    },
+    "python-copy": {
+      "id": "python-copy",
+      "question": "ஒரு shallow copy-யில் உள்ள nested list மாற்றப்பட்டால் என்ன நடக்கும்?",
+      "options": [
+        "இரு வெளிப்புறப் பட்டியல்களிலும் மாற்றம் தெரியலாம்",
+        "உள்ளமைந்த பட்டியல்களை மாற்ற முடியாது",
+        "உள்ளமைந்த எல்லாப் பொருட்களும் நகலெடுக்கப்பட்டிருக்கும்"
+      ],
+      "explanation": "Shallow copy உள்ளமைந்த பொருட்களுக்கான references-ஐப் பகிர்கிறது."
+    },
+    "sql-left": {
+      "id": "sql-left",
+      "question": "பொருந்தாத இடதுபுற வரிகளையும் வைத்திருக்கும் join எது?",
+      "options": [
+        "INNER JOIN",
+        "LEFT JOIN",
+        "CROSS JOIN"
+      ],
+      "explanation": "LEFT JOIN பொருந்தாத இடது வரிகளையும் வைத்திருக்கும்; வலதுபுற மதிப்புகள் NULL ஆகும்."
+    },
+    "git-secret": {
+      "id": "git-secret",
+      "question": "ஒரு credential பொதுக் களஞ்சியத்தில் commit செய்யப்பட்டது. முதலில் என்ன செய்ய வேண்டும்?",
+      "options": [
+        "உள்ளூர் கோப்பை நீக்கவும்",
+        "Credential-ஐ ரத்து செய்யவும் அல்லது மாற்றவும்",
+        "கிளையின் பெயரை மாற்றவும்"
+      ],
+      "explanation": "Git வரலாற்றிலிருந்து நீக்கினாலும் ஏற்கெனவே நகலெடுக்கப்பட்ட credential செல்லாததாகாது."
+    },
+    "js-closure": {
+      "id": "js-closure",
+      "question": "Callback தனது வெளிப்புறச் செயல்பாட்டின் மாறிகளை தொடர்ந்து அணுக உதவுவது எது?",
+      "options": [
+        "Closure",
+        "CSS விதி",
+        "Index"
+      ],
+      "explanation": "Closure உருவாக்கப்பட்ட lexical environment-ஐ அணுக உதவுகிறது."
+    },
+    "api-auth": {
+      "id": "api-auth",
+      "question": "வளத்தை அணுகுவதற்கான அனுமதி எங்கே சரிபார்க்கப்பட வேண்டும்?",
+      "options": [
+        "உலாவியில் மட்டும்",
+        "ஒவ்வொரு கோரிக்கைக்கும் சேவையகத்தில்",
+        "உள்நுழைவுப் பக்கத்தில் மட்டும்"
+      ],
+      "explanation": "கோரிய நபருக்கு அந்த வளத்தை அணுக அனுமதி உள்ளதா என்பதைச் சேவையகம் சரிபார்க்க வேண்டும்."
+    },
+    "docker-secret": {
+      "id": "docker-secret",
+      "question": "Production container-க்கு ரகசியத் தகவலை எவ்வாறு வழங்க வேண்டும்?",
+      "options": [
+        "Image-க்குள் சேர்க்கவும்",
+        "Runtime secret வசதியைப் பயன்படுத்தவும்",
+        "Dockerfile-இல் commit செய்யவும்"
+      ],
+      "explanation": "Runtime-இல் வழங்குவது image layers-இல் credentials பதியாமல் தடுக்கிறது."
+    },
+    "react-state": {
+      "id": "react-state",
+      "question": "புதிய state முந்தைய state-ஐச் சார்ந்திருந்தால் பாதுகாப்பான புதுப்பிப்பு எது?",
+      "options": [
+        "State-ஐ நேரடியாக மாற்றுவது",
+        "Functional updater பயன்படுத்துவது",
+        "பக்கத்தை மீண்டும் ஏற்றுவது"
+      ],
+      "explanation": "Functional updater நிலுவையிலுள்ள முந்தைய state-ஐப் பெறுகிறது."
+    },
+    "react-effect": {
+      "id": "react-effect",
+      "question": "ஒரு effect நிகழ்விற்கு subscribe செய்கிறது. Cleanup என்ன செய்ய வேண்டும்?",
+      "options": [
+        "Subscription-ஐ நீக்க வேண்டும்",
+        "மேலும் ஒரு subscription சேர்க்க வேண்டும்",
+        "Component key-ஐ மாற்ற வேண்டும்"
+      ],
+      "explanation": "Cleanup பழைய subscriptions மற்றும் resource leaks-ஐத் தடுக்கிறது."
+    },
+    "node-loop": {
+      "id": "node-loop",
+      "question": "நீண்ட CPU-bound JavaScript loop என்ன விளைவை ஏற்படுத்தலாம்?",
+      "options": [
+        "மற்ற event-loop callback-களைத் தாமதப்படுத்தும்",
+        "அனைத்து callback-களையும் தானாக இணையாக இயக்கும்",
+        "Database வேலைகளை மட்டும் தடுக்கும்"
+      ],
+      "explanation": "CPU வேலை அந்த event loop-ஐத் தடுக்கிறது. பெரிய வேலைகளை worker-களுக்கு மாற்றவும்."
+    },
+    "java-equals": {
+      "id": "java-equals",
+      "question": "இரு String பொருட்களின் உள்ளடக்கத்தை எவ்வாறு ஒப்பிட வேண்டும்?",
+      "options": [
+        "== மூலம்",
+        "equals() மூலம்",
+        "Memory address மூலம்"
+      ],
+      "explanation": "equals உள்ளடக்கத்தை ஒப்பிடுகிறது; == references-ஐ ஒப்பிடுகிறது."
+    },
+    "cpp-raii": {
+      "id": "cpp-raii",
+      "question": "RAII-இன் முக்கிய நன்மை என்ன?",
+      "options": [
+        "வளங்களின் வாழ்நாள் பொருளின் வாழ்நாளுடன் இணைகிறது",
+        "Pointer-களுக்கு ownership தேவையில்லை",
+        "அனைத்து allocations-உம் global ஆகும்"
+      ],
+      "explanation": "RAII வளங்களை விடுவிப்பதை destructors மற்றும் scope முடிவுடன் இணைக்கிறது."
+    },
+    "ts-runtime": {
+      "id": "ts-runtime",
+      "question": "TypeScript interface, API-இலிருந்து வரும் JSON-ஐ runtime-இல் சரிபார்க்குமா?",
+      "options": [
+        "ஆம், தானாகவே",
+        "இல்லை; runtime validation தேவை",
+        "Array-களுக்கு மட்டும்"
+      ],
+      "explanation": "Type annotations runtime-இல் இருக்காது. வெளிப்புறத் தரவைச் சரிபார்க்க வேண்டும்."
+    },
+    "postgres-index": {
+      "id": "postgres-index",
+      "question": "பெரிய அட்டவணையில் குறிப்பிட்ட மதிப்பைத் தேடும் வினவல்களை எது மேம்படுத்தலாம்?",
+      "options": [
+        "EXPLAIN மூலம் பரிசோதிக்கப்பட்ட பொருத்தமான index",
+        "மேலும் நகல் வரிகள்",
+        "WHERE-ஐ நீக்குவது"
+      ],
+      "explanation": "Query plan மற்றும் index காரணமாக எழுதும் செயல்பாட்டிற்கு ஏற்படும் செலவைப் பரிசோதிக்கவும்."
+    },
+    "mongo-atomic": {
+      "id": "mongo-atomic",
+      "question": "Multi-document transaction இல்லாமல் எந்த அளவிலான update atomic ஆகும்?",
+      "options": [
+        "ஒரு document",
+        "அனைத்து collections ஒன்றாக",
+        "அனைத்து clusters ஒன்றாக"
+      ],
+      "explanation": "ஒரு document-இல் செய்யப்படும் write atomic ஆகும்."
+    },
+    "aws-iam": {
+      "id": "aws-iam",
+      "question": "Application service-க்கு எந்த அனுமதிகள் வழங்க வேண்டும்?",
+      "options": [
+        "அனைத்திற்கும் administrator",
+        "தேவையான வளங்களுக்கு மட்டுமே குறைந்தபட்ச அனுமதி",
+        "பகிரப்பட்ட root credential"
+      ],
+      "explanation": "தேவையான வளங்களில் தேவையான செயல்களுக்கு மட்டும் அனுமதி வழங்கவும்."
+    },
+    "k8s-ready": {
+      "id": "k8s-ready",
+      "question": "Pod-க்கு service traffic வருவதை எந்த probe கட்டுப்படுத்துகிறது?",
+      "options": [
+        "Readiness",
+        "Git hook",
+        "Image label"
+      ],
+      "explanation": "Readiness traffic-ஐக் கட்டுப்படுத்துகிறது; liveness மறுதொடக்கம் தேவையா எனச் சோதிக்கிறது."
+    },
+    "html-label": {
+      "id": "html-label",
+      "question": "காணக்கூடிய label-ஐ input-உடன் எவ்வாறு இணைப்பது?",
+      "options": [
+        "Label for மற்றும் input id பொருந்த வேண்டும்",
+        "நிறத்தால் மட்டும்",
+        "Placeholder மூலம் மட்டும்"
+      ],
+      "explanation": "வெளிப்படையான labels அணுகக்கூடிய பெயரையும் எளிதாகக் கிளிக் செய்யும் வசதியையும் தருகின்றன."
+    },
+    "css-box": {
+      "id": "css-box",
+      "question": "border-box பயன்படுத்தும்போது width எவற்றை உள்ளடக்கும்?",
+      "options": [
+        "Content மட்டும்",
+        "Content, padding மற்றும் border",
+        "Margin-களையும்"
+      ],
+      "explanation": "Border-box-இல் margin சேராது."
+    },
+    "linux-perm": {
+      "id": "linux-perm",
+      "question": "chmod 600 எந்த அனுமதியை வழங்குகிறது?",
+      "options": [
+        "உரிமையாளருக்கு மட்டும் படிக்கவும் எழுதவும்",
+        "அனைவருக்கும் இயக்க",
+        "Group-க்கு எழுத"
+      ],
+      "explanation": "600 உரிமையாளருக்கு read/write வழங்கும்; group மற்றும் பிறருக்கு அனுமதி இல்லை."
+    },
+    "dsa-search": {
+      "id": "dsa-search",
+      "question": "வழக்கமான binary search-க்கு என்ன தேவை?",
+      "options": [
+        "வரிசைப்படுத்தப்பட்ட தரவு",
+        "சீரற்ற வரிசை",
+        "Linked cycle"
+      ],
+      "explanation": "வரிசைப்படுத்தப்பட்ட தரவில் தேடல் பகுதியின் பாதியை ஒவ்வொரு படியிலும் நீக்க முடியும்."
+    },
+    "next-secret": {
+      "id": "next-secret",
+      "question": "Private API key-ஐ எங்கே பயன்படுத்த வேண்டும்?",
+      "options": [
+        "Public environment prefix இல்லாத server-only code-இல்",
+        "Client bundle code-இல்",
+        "பொது image URL-இல்"
+      ],
+      "explanation": "Private key-களை client bundle-இல் சேர்க்க வேண்டாம்."
+    },
+    "fastapi-io": {
+      "id": "fastapi-io",
+      "question": "Async endpoint-இல் blocking network I/O-ஐ நேரடியாக ஏன் தவிர்க்க வேண்டும்?",
+      "options": [
+        "அது event loop-ஐத் தடுக்கலாம்",
+        "Async-இல் network பயன்படுத்த முடியாது",
+        "அது JSON-ஐ முடக்குகிறது"
+      ],
+      "explanation": "Async client பயன்படுத்தவும் அல்லது blocking வேலையை worker thread-க்கு மாற்றவும்."
+    },
+    "security-hash": {
+      "id": "security-hash",
+      "question": "கடவுச்சொற்களை எவ்வாறு சேமிக்க வேண்டும்?",
+      "options": [
+        "மீட்டெடுக்கக்கூடிய encoding",
+        "Salt சேர்த்த adaptive password hash",
+        "Login-க்குப் பின்னால் plain text"
+      ],
+      "explanation": "ஒவ்வொரு கடவுச்சொல்லுக்கும் தனிப்பட்ட salt மற்றும் பொருத்தமான hashing work factor பயன்படுத்தவும்."
+    }
+  },
+  "Hindi": {
+    "python-mutable": {
+      "id": "python-mutable",
+      "question": "Python फ़ंक्शन में बदलने योग्य सूची को डिफ़ॉल्ट आर्ग्युमेंट क्यों नहीं बनाना चाहिए?",
+      "options": [
+        "एक ही सूची कई कॉल में दोबारा इस्तेमाल हो सकती है",
+        "सूचियाँ फ़ंक्शन को नहीं दी जा सकतीं",
+        "सूचियाँ हमेशा अपरिवर्तनीय होती हैं"
+      ],
+      "explanation": "डिफ़ॉल्ट मान फ़ंक्शन की परिभाषा के समय एक बार बनते हैं। None लें और फ़ंक्शन के अंदर नई सूची बनाएँ।"
+    },
+    "sql-parameter": {
+      "id": "sql-parameter",
+      "question": "अविश्वसनीय इनपुट को SQL क्वेरी में कैसे शामिल करना चाहिए?",
+      "options": [
+        "इनपुट सीधे जोड़कर",
+        "Bound parameters से",
+        "इनपुट से खाली जगह हटाकर"
+      ],
+      "explanation": "Bound parameters मानों को SQL सिंटैक्स से अलग रखते हैं। इनपुट सीधे न जोड़ें।"
+    },
+    "git-merge": {
+      "id": "git-merge",
+      "question": "Merge conflict सुलझाने का उद्देश्य क्या है?",
+      "options": [
+        "दोनों शाखाएँ मिटाना",
+        "विरोधी बदलावों को मिलाकर सही बदलाव commit करना",
+        "Remote commit अपने आप हटाना"
+      ],
+      "explanation": "विरोधी बदलावों की जाँच करें, इच्छित बदलाव मिलाएँ, stage करें और merge पूरा करें।"
+    },
+    "api-idempotent": {
+      "id": "api-idempotent",
+      "question": "Idempotent ऑपरेशन क्या सुनिश्चित करता है?",
+      "options": [
+        "हर उत्तर बिल्कुल एक जैसा हो",
+        "दोहराने पर वही इच्छित प्रभाव हो जो एक बार करने पर होता है",
+        "कभी त्रुटि न आए"
+      ],
+      "explanation": "Idempotence सर्वर पर इच्छित प्रभाव से जुड़ा है, समान response या status code से नहीं।"
+    },
+    "docker-image": {
+      "id": "docker-image",
+      "question": "Container और image में क्या अंतर है?",
+      "options": [
+        "Container image से बना चलता हुआ या रुका हुआ instance है",
+        "Image एक चलता हुआ process है",
+        "दोनों एक ही हैं"
+      ],
+      "explanation": "Image पैक किया हुआ filesystem और configuration है; container उसे runtime state के साथ उपयोग करता है।"
+    },
+    "javascript-async": {
+      "id": "javascript-async",
+      "question": "Async फ़ंक्शन में Promise को await करने पर क्या होता है?",
+      "options": [
+        "ब्राउज़र के सारे thread रुकते हैं",
+        "Promise के settle होने तक वह फ़ंक्शन रुकता है",
+        "हर rejection सफलता बन जाता है"
+      ],
+      "explanation": "Await उस async फ़ंक्शन को रोकता है। Rejection त्रुटि की तरह उठता है जिसे try/catch सँभाल सकता है।"
+    },
+    "python-copy": {
+      "id": "python-copy",
+      "question": "Shallow copy में मौजूद nested list बदलने पर क्या हो सकता है?",
+      "options": [
+        "दोनों बाहरी सूचियों में बदलाव दिख सकता है",
+        "Nested list अपरिवर्तनीय बन जाती है",
+        "सभी nested object अलग कॉपी हो चुके होते हैं"
+      ],
+      "explanation": "Shallow copy nested object के references साझा करती है।"
+    },
+    "sql-left": {
+      "id": "sql-left",
+      "question": "कौन-सा join बिना मिलान वाली बाईं पंक्तियाँ भी रखता है?",
+      "options": [
+        "INNER JOIN",
+        "LEFT JOIN",
+        "CROSS JOIN"
+      ],
+      "explanation": "LEFT JOIN बिना मिलान वाली बाईं पंक्तियाँ रखता है और दाईं ओर NULL देता है।"
+    },
+    "git-secret": {
+      "id": "git-secret",
+      "question": "एक credential सार्वजनिक repository में commit हो गया। पहले क्या करें?",
+      "options": [
+        "केवल स्थानीय फ़ाइल मिटाएँ",
+        "Credential रद्द करें या बदलें",
+        "शाखा का नाम बदलें"
+      ],
+      "explanation": "History हटाने से पहले से कॉपी किए गए credential अमान्य नहीं होते।"
+    },
+    "js-closure": {
+      "id": "js-closure",
+      "question": "Callback को बाहरी फ़ंक्शन के variables तक पहुँच बनाए रखने में क्या मदद करता है?",
+      "options": [
+        "Closure",
+        "CSS नियम",
+        "Index"
+      ],
+      "explanation": "Closure अपने निर्माण के lexical environment तक पहुँच बनाए रखता है।"
+    },
+    "api-auth": {
+      "id": "api-auth",
+      "question": "Resource authorization कहाँ जाँचना चाहिए?",
+      "options": [
+        "केवल ब्राउज़र में",
+        "हर अनुरोध पर सर्वर में",
+        "केवल login पेज पर"
+      ],
+      "explanation": "सर्वर पर अनुरोधकर्ता की अनुमति को माँगे गए resource के अनुसार जाँचें।"
+    },
+    "docker-secret": {
+      "id": "docker-secret",
+      "question": "Production container को secret कैसे देना चाहिए?",
+      "options": [
+        "Image में डालकर",
+        "Runtime secret mechanism से",
+        "Dockerfile में commit करके"
+      ],
+      "explanation": "Runtime पर देने से credential image layers में नहीं जुड़ते।"
+    },
+    "react-state": {
+      "id": "react-state",
+      "question": "नई state पुरानी state पर निर्भर हो तो कौन-सा update सुरक्षित है?",
+      "options": [
+        "State सीधे बदलना",
+        "Functional updater का उपयोग",
+        "पेज reload करना"
+      ],
+      "explanation": "Functional updater को pending previous state मिलती है।"
+    },
+    "react-effect": {
+      "id": "react-effect",
+      "question": "Effect किसी event की subscription बनाता है। Cleanup को क्या करना चाहिए?",
+      "options": [
+        "Subscription हटाना",
+        "एक और subscription जोड़ना",
+        "Component key बदलना"
+      ],
+      "explanation": "Cleanup पुरानी subscriptions और resource leaks रोकता है।"
+    },
+    "node-loop": {
+      "id": "node-loop",
+      "question": "लंबा CPU-bound JavaScript loop क्या कर सकता है?",
+      "options": [
+        "दूसरे event-loop callbacks को देर करा सकता है",
+        "सभी callbacks स्वतः समानांतर चला सकता है",
+        "केवल database कार्य रोक सकता है"
+      ],
+      "explanation": "CPU कार्य अपने event loop को रोकता है; भारी कार्य workers को दें।"
+    },
+    "java-equals": {
+      "id": "java-equals",
+      "question": "दो String object की सामग्री कैसे तुलना करनी चाहिए?",
+      "options": [
+        "== से",
+        "equals() से",
+        "Memory address से"
+      ],
+      "explanation": "equals सामग्री की और == references की तुलना करता है।"
+    },
+    "cpp-raii": {
+      "id": "cpp-raii",
+      "question": "RAII का मुख्य लाभ क्या है?",
+      "options": [
+        "Resource का जीवनकाल object के जीवनकाल से जुड़ता है",
+        "Pointers को ownership नहीं चाहिए",
+        "सभी allocations global बनते हैं"
+      ],
+      "explanation": "RAII resource cleanup को destructor और scope समाप्ति से जोड़ता है।"
+    },
+    "ts-runtime": {
+      "id": "ts-runtime",
+      "question": "क्या TypeScript interface API से आए JSON को runtime पर जाँचता है?",
+      "options": [
+        "हाँ, स्वतः",
+        "नहीं, runtime validation चाहिए",
+        "केवल arrays के लिए"
+      ],
+      "explanation": "Type annotations runtime पर मिट जाते हैं; बाहरी डेटा को जाँचना चाहिए।"
+    },
+    "postgres-index": {
+      "id": "postgres-index",
+      "question": "बड़ी table में चुनिंदा equality lookups को क्या बेहतर कर सकता है?",
+      "options": [
+        "EXPLAIN से जाँचा गया उपयुक्त index",
+        "और duplicate rows",
+        "WHERE हटाना"
+      ],
+      "explanation": "Query plan और index के write overhead की जाँच करें।"
+    },
+    "mongo-atomic": {
+      "id": "mongo-atomic",
+      "question": "Multi-document transaction के बिना किस सीमा का update atomic होता है?",
+      "options": [
+        "एक document",
+        "सभी collections एक साथ",
+        "सभी clusters एक साथ"
+      ],
+      "explanation": "एक document पर write atomic होता है।"
+    },
+    "aws-iam": {
+      "id": "aws-iam",
+      "question": "Application service को कैसी permissions मिलनी चाहिए?",
+      "options": [
+        "हर जगह administrator",
+        "ज़रूरी resources के लिए न्यूनतम अनुमति",
+        "साझा root credential"
+      ],
+      "explanation": "केवल ज़रूरी resources पर ज़रूरी actions की अनुमति दें।"
+    },
+    "k8s-ready": {
+      "id": "k8s-ready",
+      "question": "Pod को service traffic मिलने पर कौन-सी probe नियंत्रण करती है?",
+      "options": [
+        "Readiness",
+        "Git hook",
+        "Image label"
+      ],
+      "explanation": "Readiness traffic नियंत्रित करती है; liveness restart की आवश्यकता जाँचती है।"
+    },
+    "html-label": {
+      "id": "html-label",
+      "question": "दिखने वाले label को input से कैसे जोड़ें?",
+      "options": [
+        "Label for और input id मिलाकर",
+        "केवल रंग से",
+        "केवल placeholder से"
+      ],
+      "explanation": "स्पष्ट labels accessible नाम और क्लिक करने योग्य क्षेत्र देते हैं।"
+    },
+    "css-box": {
+      "id": "css-box",
+      "question": "border-box में width में क्या शामिल होता है?",
+      "options": [
+        "केवल content",
+        "Content, padding और border",
+        "Margins भी"
+      ],
+      "explanation": "Border-box में margins शामिल नहीं होते।"
+    },
+    "linux-perm": {
+      "id": "linux-perm",
+      "question": "chmod 600 कौन-सी अनुमति देता है?",
+      "options": [
+        "केवल owner को read/write",
+        "सबको execute",
+        "Group को write"
+      ],
+      "explanation": "600 owner को read/write देता है; group और अन्य को कोई अनुमति नहीं।"
+    },
+    "dsa-search": {
+      "id": "dsa-search",
+      "question": "सामान्य binary search के लिए क्या आवश्यक है?",
+      "options": [
+        "Sorted क्रम",
+        "बेतरतीब क्रम",
+        "Linked cycle"
+      ],
+      "explanation": "Sorted क्रम से हर चरण में खोज क्षेत्र का आधा भाग हटाया जा सकता है।"
+    },
+    "next-secret": {
+      "id": "next-secret",
+      "question": "Private API key कहाँ इस्तेमाल करनी चाहिए?",
+      "options": [
+        "Public environment prefix के बिना server-only code में",
+        "Client bundle code में",
+        "Public image URL में"
+      ],
+      "explanation": "Private keys client bundle में न रखें।"
+    },
+    "fastapi-io": {
+      "id": "fastapi-io",
+      "question": "Async endpoint में blocking network I/O सीधे क्यों न करें?",
+      "options": [
+        "यह event loop रोक सकता है",
+        "Async में network संभव नहीं",
+        "यह JSON बंद कर देता है"
+      ],
+      "explanation": "Async client लें या blocking कार्य worker thread में चलाएँ।"
+    },
+    "security-hash": {
+      "id": "security-hash",
+      "question": "Passwords कैसे रखने चाहिए?",
+      "options": [
+        "वापस खोली जा सकने वाली encoding में",
+        "Salted adaptive password hashes में",
+        "Login के पीछे plain text में"
+      ],
+      "explanation": "हर password के लिए अलग salt और उचित hashing work factor रखें।"
+    }
+  },
+  "Telugu": {
+    "python-mutable": {
+      "id": "python-mutable",
+      "question": "Python ఫంక్షన్‌లో మార్చగల జాబితాను default argument‌గా ఎందుకు నివారించాలి?",
+      "options": [
+        "ఒకే జాబితా పలు కాల్స్‌లో మళ్లీ ఉపయోగించబడవచ్చు",
+        "జాబితాలను ఫంక్షన్‌కు పంపలేం",
+        "జాబితాలు ఎప్పుడూ మార్చలేనివి"
+      ],
+      "explanation": "ఫంక్షన్ నిర్వచించినప్పుడు default arguments ఒక్కసారే తయారవుతాయి. None వాడి లోపల కొత్త జాబితా సృష్టించండి."
+    },
+    "sql-parameter": {
+      "id": "sql-parameter",
+      "question": "నమ్మదగని ఇన్‌పుట్‌ను SQL queryలో ఎలా చేర్చాలి?",
+      "options": [
+        "ఇన్‌పుట్‌ను నేరుగా కలపాలి",
+        "Bound parameters వాడాలి",
+        "ఇన్‌పుట్‌లో ఖాళీలు తొలగించాలి"
+      ],
+      "explanation": "Bound parameters విలువలను SQL syntax నుండి వేరుగా ఉంచుతాయి. ఇన్‌పుట్‌ను నేరుగా కలపవద్దు."
+    },
+    "git-merge": {
+      "id": "git-merge",
+      "question": "Merge conflict పరిష్కరించడం యొక్క ఉద్దేశం ఏమిటి?",
+      "options": [
+        "రెండు branches తొలగించడం",
+        "విరుద్ధమైన మార్పులను సమన్వయం చేసి commit చేయడం",
+        "Remote commits స్వయంగా తొలగించడం"
+      ],
+      "explanation": "విరుద్ధమైన మార్పులను పరిశీలించి అవసరమైన ఫలితాన్ని సమన్వయం చేసి stage చేసి merge పూర్తి చేయండి."
+    },
+    "api-idempotent": {
+      "id": "api-idempotent",
+      "question": "Idempotent operation ఏ హామీ ఇస్తుంది?",
+      "options": [
+        "ప్రతి response ఒకేలా ఉంటుంది",
+        "మళ్లీ చేసినా ఒక్కసారి చేసిన అదే ఉద్దేశిత ప్రభావం ఉంటుంది",
+        "ఎప్పుడూ error రాదు"
+      ],
+      "explanation": "Idempotence సర్వర్‌పై ఉద్దేశిత ప్రభావానికి సంబంధించినది; responses లేదా status codes ఒకేలా ఉండనవసరం లేదు."
+    },
+    "docker-image": {
+      "id": "docker-image",
+      "question": "Container, image నుండి ఎలా భిన్నంగా ఉంటుంది?",
+      "options": [
+        "Container అనేది image నుండి సృష్టించిన నడుస్తున్న లేదా ఆగిన instance",
+        "Image ఒక నడుస్తున్న process",
+        "రెండూ ఒకటే"
+      ],
+      "explanation": "Image ప్యాక్ చేసిన filesystem మరియు configuration; container దానిని runtime stateతో ఉపయోగిస్తుంది."
+    },
+    "javascript-async": {
+      "id": "javascript-async",
+      "question": "Async ఫంక్షన్‌లో Promiseను await చేస్తే ఏమవుతుంది?",
+      "options": [
+        "అన్ని browser threads ఆగిపోతాయి",
+        "Promise settle అయ్యేవరకు ఆ ఫంక్షన్ ఆగుతుంది",
+        "ప్రతి rejection విజయంగా మారుతుంది"
+      ],
+      "explanation": "Await ఆ async ఫంక్షన్‌ను నిలిపివేస్తుంది. Rejection errorగా వస్తుంది; try/catchతో నిర్వహించవచ్చు."
+    },
+    "python-copy": {
+      "id": "python-copy",
+      "question": "Shallow copyలో ఉన్న nested list మారితే ఏమవుతుంది?",
+      "options": [
+        "రెండు బయట జాబితాల్లో మార్పు కనిపించవచ్చు",
+        "Nested list మార్చలేనిదవుతుంది",
+        "అన్ని nested objects వేరుగా కాపీ అయ్యాయి"
+      ],
+      "explanation": "Shallow copy nested objects referencesను పంచుకుంటుంది."
+    },
+    "sql-left": {
+      "id": "sql-left",
+      "question": "సరిపోలని ఎడమవైపు rowsను కూడా ఏ join ఉంచుతుంది?",
+      "options": [
+        "INNER JOIN",
+        "LEFT JOIN",
+        "CROSS JOIN"
+      ],
+      "explanation": "LEFT JOIN సరిపోలని ఎడమ rowsను ఉంచి కుడివైపు NULL విలువలు ఇస్తుంది."
+    },
+    "git-secret": {
+      "id": "git-secret",
+      "question": "ఒక credential public repositoryలో commit అయింది. మొదట ఏం చేయాలి?",
+      "options": [
+        "స్థానిక ఫైల్ మాత్రమే తొలగించాలి",
+        "Credential రద్దు చేయాలి లేదా మార్చాలి",
+        "Branch పేరు మార్చాలి"
+      ],
+      "explanation": "History తొలగించినా అప్పటికే కాపీ అయిన credential చెల్లకుండా పోదు."
+    },
+    "js-closure": {
+      "id": "js-closure",
+      "question": "Callback తన బయట ఫంక్షన్ variablesను చేరుకోవడానికి ఏది సహాయపడుతుంది?",
+      "options": [
+        "Closure",
+        "CSS నియమం",
+        "Index"
+      ],
+      "explanation": "Closure తాను సృష్టించబడిన lexical environmentను అందుబాటులో ఉంచుతుంది."
+    },
+    "api-auth": {
+      "id": "api-auth",
+      "question": "Resource authorization ఎక్కడ తనిఖీ చేయాలి?",
+      "options": [
+        "Browserలో మాత్రమే",
+        "ప్రతి requestకు serverలో",
+        "Login పేజీలో మాత్రమే"
+      ],
+      "explanation": "అభ్యర్థి అనుమతులను కోరిన resourceకు అనుగుణంగా serverలో తనిఖీ చేయండి."
+    },
+    "docker-secret": {
+      "id": "docker-secret",
+      "question": "Production containerకు secret ఎలా ఇవ్వాలి?",
+      "options": [
+        "Imageలో ఉంచాలి",
+        "Runtime secret mechanism వాడాలి",
+        "Dockerfileలో commit చేయాలి"
+      ],
+      "explanation": "Runtimeలో ఇవ్వడం వల్ల credentials image layersలో నిల్వ కావు."
+    },
+    "react-state": {
+      "id": "react-state",
+      "question": "కొత్త state పాత stateపై ఆధారపడితే ఏ update సురక్షితం?",
+      "options": [
+        "Stateను నేరుగా మార్చడం",
+        "Functional updater వాడడం",
+        "పేజీ reload చేయడం"
+      ],
+      "explanation": "Functional updaterకు pending previous state అందుతుంది."
+    },
+    "react-effect": {
+      "id": "react-effect",
+      "question": "Effect ఒక eventకు subscribe చేస్తుంది. Cleanup ఏం చేయాలి?",
+      "options": [
+        "Subscription తొలగించాలి",
+        "ఇంకో subscription చేర్చాలి",
+        "Component key మార్చాలి"
+      ],
+      "explanation": "Cleanup పాత subscriptions మరియు resource leaksను నివారిస్తుంది."
+    },
+    "node-loop": {
+      "id": "node-loop",
+      "question": "పెద్ద CPU-bound JavaScript loop ఏమి చేయవచ్చు?",
+      "options": [
+        "ఇతర event-loop callbacksను ఆలస్యం చేయవచ్చు",
+        "అన్ని callbacksను స్వయంగా సమాంతరంగా నడుపుతుంది",
+        "Database పనిని మాత్రమే ఆపుతుంది"
+      ],
+      "explanation": "CPU పని తన event loopను ఆపుతుంది; పెద్ద పనులను workersకు ఇవ్వండి."
+    },
+    "java-equals": {
+      "id": "java-equals",
+      "question": "రెండు String objectsలోని విషయాన్ని ఎలా పోల్చాలి?",
+      "options": [
+        "==తో",
+        "equals()తో",
+        "Memory addressesతో"
+      ],
+      "explanation": "equals విషయాన్ని పోలుస్తుంది; == referencesను పోలుస్తుంది."
+    },
+    "cpp-raii": {
+      "id": "cpp-raii",
+      "question": "RAII ముఖ్య ప్రయోజనం ఏమిటి?",
+      "options": [
+        "Resource lifetime object lifetimeతో ముడిపడుతుంది",
+        "Pointersకు ownership అవసరం లేదు",
+        "అన్ని allocations global అవుతాయి"
+      ],
+      "explanation": "RAII resource cleanupను destructors మరియు scope ముగింపుతో ముడిపెడుతుంది."
+    },
+    "ts-runtime": {
+      "id": "ts-runtime",
+      "question": "TypeScript interface, API నుండి వచ్చిన JSONను runtimeలో తనిఖీ చేస్తుందా?",
+      "options": [
+        "అవును స్వయంగా",
+        "లేదు, runtime validation అవసరం",
+        "Arraysకు మాత్రమే"
+      ],
+      "explanation": "Type annotations runtimeలో ఉండవు; బయట డేటాను ధృవీకరించాలి."
+    },
+    "postgres-index": {
+      "id": "postgres-index",
+      "question": "పెద్ద tableలో ఎంపిక చేసిన equality lookupsను ఏది మెరుగుపరచవచ్చు?",
+      "options": [
+        "EXPLAINతో తనిఖీ చేసిన తగిన index",
+        "మరిన్ని duplicate rows",
+        "WHERE తొలగించడం"
+      ],
+      "explanation": "Query plan మరియు index వల్ల write overheadను పరిశీలించండి."
+    },
+    "mongo-atomic": {
+      "id": "mongo-atomic",
+      "question": "Multi-document transaction లేకుండా ఏ స్థాయి update atomic అవుతుంది?",
+      "options": [
+        "ఒక document",
+        "అన్ని collections కలిసి",
+        "అన్ని clusters కలిసి"
+      ],
+      "explanation": "ఒక documentపై write atomic అవుతుంది."
+    },
+    "aws-iam": {
+      "id": "aws-iam",
+      "question": "Application serviceకు ఎలాంటి permissions ఇవ్వాలి?",
+      "options": [
+        "అన్నిటికీ administrator",
+        "అవసరమైన resourcesకు కనీస అనుమతులు",
+        "పంచుకున్న root credential"
+      ],
+      "explanation": "అవసరమైన resourcesపై అవసరమైన actionsకు మాత్రమే అనుమతి ఇవ్వండి."
+    },
+    "k8s-ready": {
+      "id": "k8s-ready",
+      "question": "Podకు service traffic అందడాన్ని ఏ probe నియంత్రిస్తుంది?",
+      "options": [
+        "Readiness",
+        "Git hook",
+        "Image label"
+      ],
+      "explanation": "Readiness trafficను నియంత్రిస్తుంది; liveness restart అవసరాన్ని తనిఖీ చేస్తుంది."
+    },
+    "html-label": {
+      "id": "html-label",
+      "question": "కనిపించే labelను inputతో ఎలా కలపాలి?",
+      "options": [
+        "Label for, input id సరిపోల్చాలి",
+        "రంగు ద్వారా మాత్రమే",
+        "Placeholder ద్వారా మాత్రమే"
+      ],
+      "explanation": "స్పష్టమైన labels accessible పేరు మరియు క్లిక్ చేయగల ప్రాంతాన్ని అందిస్తాయి."
+    },
+    "css-box": {
+      "id": "css-box",
+      "question": "border-boxలో widthలో ఏముంటాయి?",
+      "options": [
+        "Content మాత్రమే",
+        "Content, padding మరియు border",
+        "Margins కూడా"
+      ],
+      "explanation": "Border-boxలో margins ఉండవు."
+    },
+    "linux-perm": {
+      "id": "linux-perm",
+      "question": "chmod 600 ఏ అనుమతి ఇస్తుంది?",
+      "options": [
+        "Ownerకు మాత్రమే read/write",
+        "అందరికీ execute",
+        "Groupకు write"
+      ],
+      "explanation": "600 ownerకు read/write ఇస్తుంది; group మరియు ఇతరులకు అనుమతి లేదు."
+    },
+    "dsa-search": {
+      "id": "dsa-search",
+      "question": "సాధారణ binary searchకు ఏమి అవసరం?",
+      "options": [
+        "క్రమబద్ధీకరించిన డేటా",
+        "యాదృచ్ఛిక క్రమం",
+        "Linked cycle"
+      ],
+      "explanation": "క్రమబద్ధీకరించిన డేటాలో ప్రతి దశలో సగం శోధన ప్రాంతాన్ని తొలగించవచ్చు."
+    },
+    "next-secret": {
+      "id": "next-secret",
+      "question": "Private API keyను ఎక్కడ ఉపయోగించాలి?",
+      "options": [
+        "Public environment prefix లేని server-only codeలో",
+        "Client bundle codeలో",
+        "Public image URLలో"
+      ],
+      "explanation": "Private keysను client bundlesలో ఉంచవద్దు."
+    },
+    "fastapi-io": {
+      "id": "fastapi-io",
+      "question": "Async endpointలో blocking network I/Oను నేరుగా ఎందుకు నివారించాలి?",
+      "options": [
+        "అది event loopను ఆపవచ్చు",
+        "Asyncలో network వాడలేం",
+        "అది JSONను నిలిపివేస్తుంది"
+      ],
+      "explanation": "Async client వాడండి లేదా blocking పనిని worker threadలో చేయండి."
+    },
+    "security-hash": {
+      "id": "security-hash",
+      "question": "Passwordsను ఎలా నిల్వ చేయాలి?",
+      "options": [
+        "తిరిగి మార్చగల encodingలో",
+        "Salted adaptive password hashesలో",
+        "Login వెనుక plain textలో"
+      ],
+      "explanation": "ప్రతి passwordకు ప్రత్యేక salt మరియు తగిన hashing work factor వాడండి."
+    }
+  },
+  "Bengali": {
+    "python-mutable": {
+      "id": "python-mutable",
+      "question": "Python ফাংশনে পরিবর্তনযোগ্য তালিকাকে default argument করা এড়ানো উচিত কেন?",
+      "options": [
+        "একই তালিকা একাধিক কলে আবার ব্যবহার হতে পারে",
+        "তালিকা ফাংশনে পাঠানো যায় না",
+        "তালিকা সবসময় অপরিবর্তনীয়"
+      ],
+      "explanation": "ফাংশন সংজ্ঞায়িত করার সময় default argument একবার তৈরি হয়। None ব্যবহার করে ফাংশনের ভিতরে নতুন তালিকা তৈরি করুন।"
+    },
+    "sql-parameter": {
+      "id": "sql-parameter",
+      "question": "অবিশ্বস্ত ইনপুট SQL queryতে কীভাবে যোগ করা উচিত?",
+      "options": [
+        "ইনপুট সরাসরি জুড়ে",
+        "Bound parameters দিয়ে",
+        "ইনপুটের ফাঁকা জায়গা সরিয়ে"
+      ],
+      "explanation": "Bound parameters ডেটাকে SQL syntax থেকে আলাদা রাখে। ইনপুট সরাসরি জুড়বেন না।"
+    },
+    "git-merge": {
+      "id": "git-merge",
+      "question": "Merge conflict সমাধানের উদ্দেশ্য কী?",
+      "options": [
+        "দুই branch মুছে ফেলা",
+        "বিরোধী পরিবর্তন মিলিয়ে সঠিক পরিবর্তন commit করা",
+        "Remote commit স্বয়ংক্রিয়ভাবে বাদ দেওয়া"
+      ],
+      "explanation": "বিরোধী পরিবর্তন পরীক্ষা করে কাঙ্ক্ষিত ফল মিলিয়ে stage করুন এবং merge শেষ করুন।"
+    },
+    "api-idempotent": {
+      "id": "api-idempotent",
+      "question": "Idempotent operation কী নিশ্চিত করে?",
+      "options": [
+        "প্রতিটি response হুবহু এক হবে",
+        "বারবার করলেও একবার করার মতো একই উদ্দেশ্যগত প্রভাব হবে",
+        "কখনো error হবে না"
+      ],
+      "explanation": "Idempotence সার্ভারে উদ্দেশ্যগত প্রভাব নিয়ে; একই response বা status code নিয়ে নয়।"
+    },
+    "docker-image": {
+      "id": "docker-image",
+      "question": "Container এবং image-এর পার্থক্য কী?",
+      "options": [
+        "Container হলো image থেকে তৈরি চলমান বা বন্ধ instance",
+        "Image হলো চলমান process",
+        "দুটিই একই"
+      ],
+      "explanation": "Image প্যাক করা filesystem ও configuration; container সেটিকে runtime stateসহ ব্যবহার করে।"
+    },
+    "javascript-async": {
+      "id": "javascript-async",
+      "question": "Async ফাংশনে Promise-কে await করলে কী হয়?",
+      "options": [
+        "ব্রাউজারের সব thread বন্ধ হয়",
+        "Promise settle হওয়া পর্যন্ত ওই ফাংশন থামে",
+        "প্রতিটি rejection সফল হয়"
+      ],
+      "explanation": "Await ওই async ফাংশন স্থগিত করে। Rejection error তোলে, যা try/catch দিয়ে সামলানো যায়।"
+    },
+    "python-copy": {
+      "id": "python-copy",
+      "question": "Shallow copyতে থাকা nested list বদলালে কী হতে পারে?",
+      "options": [
+        "দুই বাইরের তালিকাতেই পরিবর্তন দেখা যেতে পারে",
+        "Nested list অপরিবর্তনীয় হয়",
+        "সব nested object আলাদাভাবে কপি হয়েছে"
+      ],
+      "explanation": "Shallow copy nested object-এর references ভাগ করে।"
+    },
+    "sql-left": {
+      "id": "sql-left",
+      "question": "কোন join মিল না থাকা বামদিকের rowও রাখে?",
+      "options": [
+        "INNER JOIN",
+        "LEFT JOIN",
+        "CROSS JOIN"
+      ],
+      "explanation": "LEFT JOIN মিল না থাকা বাম row রেখে ডানদিকে NULL দেয়।"
+    },
+    "git-secret": {
+      "id": "git-secret",
+      "question": "একটি credential public repositoryতে commit হয়েছে। প্রথমে কী করবেন?",
+      "options": [
+        "শুধু স্থানীয় ফাইল মুছবেন",
+        "Credential বাতিল বা পরিবর্তন করবেন",
+        "Branch-এর নাম বদলাবেন"
+      ],
+      "explanation": "History মুছলে আগে কপি হওয়া credential অকার্যকর হয় না।"
+    },
+    "js-closure": {
+      "id": "js-closure",
+      "question": "Callback বাইরের ফাংশনের variables ব্যবহার করতে পারে কিসের কারণে?",
+      "options": [
+        "Closure",
+        "CSS নিয়ম",
+        "Index"
+      ],
+      "explanation": "Closure নিজের তৈরি হওয়ার lexical environment ব্যবহার করতে দেয়।"
+    },
+    "api-auth": {
+      "id": "api-auth",
+      "question": "Resource authorization কোথায় পরীক্ষা করতে হবে?",
+      "options": [
+        "শুধু ব্রাউজারে",
+        "প্রতিটি request-এ সার্ভারে",
+        "শুধু login পেজে"
+      ],
+      "explanation": "সার্ভারে অনুরোধকারীর অনুমতি চাওয়া resource অনুযায়ী পরীক্ষা করুন।"
+    },
+    "docker-secret": {
+      "id": "docker-secret",
+      "question": "Production container-কে secret কীভাবে দেওয়া উচিত?",
+      "options": [
+        "Image-এর মধ্যে রেখে",
+        "Runtime secret mechanism দিয়ে",
+        "Dockerfile-এ commit করে"
+      ],
+      "explanation": "Runtime-এ দিলে credentials image layers-এ জমা হয় না।"
+    },
+    "react-state": {
+      "id": "react-state",
+      "question": "নতুন state আগের state-এর ওপর নির্ভর করলে কোন update নিরাপদ?",
+      "options": [
+        "সরাসরি state বদলানো",
+        "Functional updater ব্যবহার",
+        "পেজ reload করা"
+      ],
+      "explanation": "Functional updater pending previous state পায়।"
+    },
+    "react-effect": {
+      "id": "react-effect",
+      "question": "Effect কোনো event subscribe করে। Cleanup কী করবে?",
+      "options": [
+        "Subscription সরাবে",
+        "আরেকটি subscription যোগ করবে",
+        "Component key বদলাবে"
+      ],
+      "explanation": "Cleanup পুরোনো subscription ও resource leak আটকায়।"
+    },
+    "node-loop": {
+      "id": "node-loop",
+      "question": "দীর্ঘ CPU-bound JavaScript loop কী করতে পারে?",
+      "options": [
+        "অন্য event-loop callback দেরি করাতে পারে",
+        "সব callback নিজে থেকেই সমান্তরালে চালায়",
+        "শুধু database কাজ থামায়"
+      ],
+      "explanation": "CPU কাজ নিজের event loop আটকে দেয়; ভারী কাজ workers-কে দিন।"
+    },
+    "java-equals": {
+      "id": "java-equals",
+      "question": "দুটি String object-এর বিষয়বস্তু কীভাবে তুলনা করা উচিত?",
+      "options": [
+        "== দিয়ে",
+        "equals() দিয়ে",
+        "Memory address দিয়ে"
+      ],
+      "explanation": "equals বিষয়বস্তু তুলনা করে; == references তুলনা করে।"
+    },
+    "cpp-raii": {
+      "id": "cpp-raii",
+      "question": "RAII-এর প্রধান সুবিধা কী?",
+      "options": [
+        "Resource-এর জীবনকাল object-এর জীবনকালের সঙ্গে যুক্ত",
+        "Pointers-এর ownership লাগে না",
+        "সব allocation global হয়"
+      ],
+      "explanation": "RAII resource cleanup-কে destructor ও scope শেষের সঙ্গে যুক্ত করে।"
+    },
+    "ts-runtime": {
+      "id": "ts-runtime",
+      "question": "TypeScript interface কি API থেকে আসা JSON runtime-এ যাচাই করে?",
+      "options": [
+        "হ্যাঁ স্বয়ংক্রিয়ভাবে",
+        "না, runtime validation দরকার",
+        "শুধু arrays-এর জন্য"
+      ],
+      "explanation": "Type annotations runtime-এ থাকে না; বাইরের ডেটা যাচাই করতে হয়।"
+    },
+    "postgres-index": {
+      "id": "postgres-index",
+      "question": "বড় table-এ বাছাই করা equality lookup কী উন্নত করতে পারে?",
+      "options": [
+        "EXPLAIN দিয়ে যাচাই করা উপযুক্ত index",
+        "আরও duplicate row",
+        "WHERE সরানো"
+      ],
+      "explanation": "Query plan ও index-এর write overhead পরীক্ষা করুন।"
+    },
+    "mongo-atomic": {
+      "id": "mongo-atomic",
+      "question": "Multi-document transaction ছাড়া কোন পরিসরের update atomic হয়?",
+      "options": [
+        "একটি document",
+        "সব collection একসঙ্গে",
+        "সব cluster একসঙ্গে"
+      ],
+      "explanation": "একটি document-এর write atomic হয়।"
+    },
+    "aws-iam": {
+      "id": "aws-iam",
+      "question": "Application service-কে কী অনুমতি দেওয়া উচিত?",
+      "options": [
+        "সর্বত্র administrator",
+        "প্রয়োজনীয় resources-এর জন্য ন্যূনতম অনুমতি",
+        "ভাগ করা root credential"
+      ],
+      "explanation": "কেবল প্রয়োজনীয় resource-এ প্রয়োজনীয় action-এর অনুমতি দিন।"
+    },
+    "k8s-ready": {
+      "id": "k8s-ready",
+      "question": "Pod service traffic পাবে কি না কোন probe নিয়ন্ত্রণ করে?",
+      "options": [
+        "Readiness",
+        "Git hook",
+        "Image label"
+      ],
+      "explanation": "Readiness traffic নিয়ন্ত্রণ করে; liveness restart দরকার কি না দেখে।"
+    },
+    "html-label": {
+      "id": "html-label",
+      "question": "দৃশ্যমান label-কে input-এর সঙ্গে কীভাবে যুক্ত করবেন?",
+      "options": [
+        "Label for ও input id মিলিয়ে",
+        "শুধু রং দিয়ে",
+        "শুধু placeholder দিয়ে"
+      ],
+      "explanation": "স্পষ্ট label accessible নাম এবং ক্লিকযোগ্য এলাকা দেয়।"
+    },
+    "css-box": {
+      "id": "css-box",
+      "question": "border-box-এ width কী কী অন্তর্ভুক্ত করে?",
+      "options": [
+        "শুধু content",
+        "Content, padding ও border",
+        "Margins-ও"
+      ],
+      "explanation": "Border-box-এ margins অন্তর্ভুক্ত হয় না।"
+    },
+    "linux-perm": {
+      "id": "linux-perm",
+      "question": "chmod 600 কী অনুমতি দেয়?",
+      "options": [
+        "শুধু owner-কে read/write",
+        "সবাইকে execute",
+        "Group-কে write"
+      ],
+      "explanation": "600 owner-কে read/write দেয়; group ও অন্যদের অনুমতি দেয় না।"
+    },
+    "dsa-search": {
+      "id": "dsa-search",
+      "question": "সাধারণ binary search-এর জন্য কী দরকার?",
+      "options": [
+        "সাজানো ক্রম",
+        "এলোমেলো ক্রম",
+        "Linked cycle"
+      ],
+      "explanation": "সাজানো ক্রম থাকলে প্রতি ধাপে অনুসন্ধানের অর্ধেক অংশ বাদ দেওয়া যায়।"
+    },
+    "next-secret": {
+      "id": "next-secret",
+      "question": "Private API key কোথায় ব্যবহার করবেন?",
+      "options": [
+        "Public environment prefix ছাড়া server-only code-এ",
+        "Client bundle code-এ",
+        "Public image URL-এ"
+      ],
+      "explanation": "Private key client bundle-এ রাখবেন না।"
+    },
+    "fastapi-io": {
+      "id": "fastapi-io",
+      "question": "Async endpoint-এ সরাসরি blocking network I/O এড়াবেন কেন?",
+      "options": [
+        "এটি event loop আটকাতে পারে",
+        "Async-এ network ব্যবহার অসম্ভব",
+        "এটি JSON বন্ধ করে"
+      ],
+      "explanation": "Async client ব্যবহার করুন বা blocking কাজ worker thread-এ দিন।"
+    },
+    "security-hash": {
+      "id": "security-hash",
+      "question": "Passwords কীভাবে সংরক্ষণ করা উচিত?",
+      "options": [
+        "ফিরিয়ে আনা যায় এমন encoding-এ",
+        "Salted adaptive password hashes-এ",
+        "Login-এর পিছনে plain text-এ"
+      ],
+      "explanation": "প্রতি password-এর জন্য আলাদা salt ও উপযুক্ত hashing work factor ব্যবহার করুন।"
+    }
+  }
+}

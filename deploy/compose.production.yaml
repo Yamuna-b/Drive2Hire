@@ -1,0 +1,50 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: drive2hire
+      POSTGRES_DB: drive2hire
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a strong password}
+    volumes:
+      - database:/var/lib/postgresql
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U drive2hire -d drive2hire]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  api: &backend_service
+    build: ..
+    env_file: ../.env.production
+    environment:
+      DATABASE_URL: postgresql+psycopg://drive2hire:${POSTGRES_PASSWORD}@postgres:5432/drive2hire
+      DB_CREATE_TABLES: 'false'
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:size=128M,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  worker:
+    <<: *backend_service
+    command: [python, -m, backend.opportunity_worker]
+    healthcheck:
+      disable: true
+  https:
+    image: caddy:2
+    environment:
+      APP_DOMAIN: ${APP_DOMAIN:?Set your domain}
+    ports: ['80:80', '443:443']
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - caddy_config:/config
+    depends_on: [api]
+    restart: unless-stopped
+volumes:
+  database:
+  certificates:
+  caddy_config:

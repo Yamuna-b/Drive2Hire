@@ -1,0 +1,21 @@
+# Integration review — 23 October 2026
+
+No external autofill repository has been copied. Existing backend and MV3 extension remain the foundation.
+
+| Component | Actual capability and compatibility | Licence / terms | Free access and costs | Credentials / permission | Custom work |
+|---|---|---|---|---|---|
+| Direct Google OIDC | Existing exchange used access-token inspection and email lookup. Replacement uses code + PKCE, backend ID-token verification and Google `sub`. | Google identity terms; google-auth Apache-2.0 | No paid identity broker; backend hosting separate | Developer Web OAuth client; basic openid/email/profile; students need only Google accounts | Cloud configuration and two real account tests |
+| Adzuna | Backend job discovery with country/keyword/location filters | API terms and attribution; evaluation access is not unlimited production permission | Developer evaluation credentials; production terms must be checked | Developer app_id/app_key; never students' keys | Coverage test, adapter, freshness/filter/dedup |
+| Greenhouse | Public employer-board GET listings, hosted application URLs | Provider API terms | Public GET requires no key | Submission API key belongs to employer, not student | Board list, discovery adapter; handoff only without employer authorization |
+| Lever | Public employer posting GET, hosted application links | Postings API terms | Public listing access; no universal submission access | Employer credentials for keyed submission | Board adapter and hosted-form handoff |
+| python-docx-template | Word templating from confirmed facts; Python compatible | LGPL-2.1 obligations on redistribution/modification | Library free; hosting separate | No API key | Template, factual selection, preview. Not installed pending actual need; controlled workflow can use standard-library HTML/text documents |
+| Playwright | Controlled own-portal workflow tests, separate from student's existing Chrome | Apache-2.0 | Library free; browser/runtime resources separate | No universal portal permission | Site-specific fixtures; approval/content binding and outcome handling |
+| DevAshish9090 autofill repository | Candidate only; no code copied or dependency installed | Claimed MIT must be checked at exact revision before reuse | No licence fee implied; operational costs separate | No blanket permission for third-party websites | Architecture/security/site audit still required; own demo fill is smaller and easier to verify |
+| GitHub App | Optional evidence connection separate from Google login | GitHub App/API terms | Registration/API subject to quotas, backend hosting separate | Selected repos only; Contents read, Metadata read (automatic). No Actions, Administration, write or deletion | Installation ownership verification, token protection, selection, disconnect and revoke testing |
+| Tesseract + PDFium | Local scan OCR; no provider upload | Apache-2.0 Tesseract; PDFium BSD notices | Open source; CPU/hosting costs | Backend binary only | Bounded render, OCR, temporary-file cleanup and OCR fixture tests |
+
+Sources: [Google backend verification](https://developers.google.com/identity/sign-in/web/backend-auth), [Chrome identity](https://developer.chrome.com/docs/extensions/reference/api/identity), [Adzuna](https://developer.adzuna.com/overview), [Greenhouse](https://docs.greenhouse.io/job-board.html), [Lever](https://github.com/lever/postings-api), [docxtpl](https://github.com/elapouya/python-docx-template), [Playwright](https://github.com/microsoft/playwright), [GitHub Apps](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/choosing-permissions-for-a-github-app), [Tesseract](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html).
+
+Smallest supported workflow: confirm master facts/preferences → discover from selected public employer boards → deduplicate and explain matching → prepare factual documents → queue exact packages → approve selected package hashes → submit to our controlled demo portal → retain confirmation. Public employer links use manual handoff and never report automatic submission.
+
+No measured time-saving, hiring accuracy, universal ATS compatibility, real Google account success, private GitHub success or public deployment claims follow from local software tests.

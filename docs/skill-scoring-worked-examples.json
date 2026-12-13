@@ -1,0 +1,119 @@
+[
+  {
+    "case": "resume_and_profile",
+    "readiness": 50,
+    "finding": {
+      "skill": "Python",
+      "category": "required",
+      "skill_type": "programming language",
+      "evidence_phrase": "",
+      "status": "weak",
+      "candidate_status": "Partially Supported",
+      "evidence": [
+        "manually added profile skill",
+        "resume"
+      ],
+      "priority": "High",
+      "explanation": "Evidence found on candidate side: manually added profile skill, resume.",
+      "action": "Add concrete project or coding proof for Python.",
+      "priority_score": 85.8,
+      "priority_components": {
+        "requirement": 1.0,
+        "mention_count": 3,
+        "frequency": 0.6,
+        "role_relevance": 1.0,
+        "evidence_strength": 0.25,
+        "assessment_fraction": null,
+        "gap": 0.75
+      }
+    }
+  },
+  {
+    "case": "corroborated_public_evidence",
+    "readiness": 100,
+    "finding": {
+      "skill": "Python",
+      "category": "required",
+      "skill_type": "programming language",
+      "evidence_phrase": "",
+      "status": "matched",
+      "candidate_status": "Supported",
+      "evidence": [
+        "GitHub repositories",
+        "manually added profile skill",
+        "resume"
+      ],
+      "priority": "Low",
+      "explanation": "Evidence found on candidate side: GitHub repositories, manually added profile skill, resume.",
+      "action": "Highlight your Python experience for this role.",
+      "priority_score": 25.2,
+      "priority_components": {
+        "requirement": 1.0,
+        "mention_count": 3,
+        "frequency": 0.6,
+        "role_relevance": 1.0,
+        "evidence_strength": 0.8,
+        "assessment_fraction": null,
+        "gap": 0.2
+      }
+    }
+  },
+  {
+    "case": "written_claim_only",
+    "readiness": 50,
+    "finding": {
+      "skill": "Python",
+      "category": "required",
+      "skill_type": "programming language",
+      "evidence_phrase": "",
+      "status": "weak",
+      "candidate_status": "Unverified",
+      "evidence": [
+        "self-reported interview example"
+      ],
+      "priority": "High",
+      "explanation": "Evidence found on candidate side: self-reported interview example.",
+      "action": "Add concrete project or coding proof for Python.",
+      "priority_score": 92.0,
+      "priority_components": {
+        "requirement": 1.0,
+        "mention_count": 3,
+        "frequency": 0.6,
+        "role_relevance": 1.0,
+        "evidence_strength": 0,
+        "assessment_fraction": null,
+        "gap": 1
+      }
+    }
+  },
+  {
+    "case": "public_evidence_but_failed_quiz",
+    "readiness": 100,
+    "finding": {
+      "skill": "Python",
+      "category": "required",
+      "skill_type": "programming language",
+      "evidence_phrase": "",
+      "status": "matched",
+      "candidate_status": "Supported",
+      "evidence": [
+        "GitHub repositories",
+        "manually added profile skill",
+        "resume"
+      ],
+      "priority": "High",
+      "explanation": "Evidence found on candidate side: GitHub repositories, manually added profile skill, resume.",
+      "action": "Highlight your Python experience for this role.",
+      "priority_score": 79.0,
+      "priority_components": {
+        "requirement": 1.0,
+        "mention_count": 3,
+        "frequency": 0.6,
+        "role_relevance": 1.0,
+        "evidence_strength": 0.8,
+        "assessment_fraction": 0.0,
+        "gap": 0.48
+      }
+    }
+  }
+]

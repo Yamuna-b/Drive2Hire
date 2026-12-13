@@ -1,0 +1,27 @@
+# Data handling
+
+Analysis reads the current visible job page only after the user chooses Analyze and accepts consent. The request can include selected resume text, declared skills, project/repository text and coding statistics. The local parser does not send this to an LLM. Public coding providers and company-search services receive the handles or company queries required by their feature.
+
+Chrome local storage retains profiles, resume text, selected evidence, saved job snapshots and account archives until deletion. Signing out retains the account archive to allow restoration on this device. Delete all local data removes the archive too. Chrome session storage contains current analysis and the backend session token. Local data export contains personal data; the user controls its downloaded copy.
+
+PostgreSQL retains account identity, hashed expiring sessions, and records explicitly saved through account APIs: Q&A, skill notes, coding sessions and applications. Schema-only tables do not imply an active upload write path. Resume upload returns parsed text without writing a Resume row. Current job analysis does not write an analysis history.
+
+Server account export excludes authentication-session hashes. Server account deletion removes account-owned rows and invalidates all sessions. Browser-local deletion is separate and must be performed on each device. Expired session rows may remain until account deletion; they are rejected for authentication. No automatic data-retention schedule or backup expiry is implemented. Production operations must define those policies before promising deletion from backups.
+
+Optional Gemini requests currently send job-description text for extraction, requested skills and language for questions, and interview-answer context for coaching. Resume upload/parsing does not itself send the uploaded resume to Gemini. Model-provider processing and retention policies apply when that option is enabled. Check the consent shown in Settings before enabling it. API credentials remain on the backend.
+
+Successful job-requirement extraction is cached in backend process memory for five minutes (at most 128 entries); the cache excludes candidate profiles and resumes. Analysis endpoints have process-local burst limits and the provider has a daily call budget. These limits reset on restart and are not a substitute for shared limits in a multi-worker deployment.
+
+Incorrect-skill reports are stored locally on the device, at most 200 reports, and are not uploaded for training. Site exclusions prevent page reading and coding observation on matching hosts and subdomains. Only supported job/coding hosts have permanent page permissions; other pages require a user-granted active-tab action.
+
+Platform-policy and legal compliance have not been assessed. Evidence labels and scores are heuristics; “Supported” means corroborating public evidence, not skill certification or a hiring probability. Before distribution, the operator must supply a real privacy contact and hosted policy/terms, and define retention, access and deletion procedures. No operator contact or compliance certification has been invented in this project.
+
+
+Job results can arrive in two stages: an initial local-parser comparison using available device evidence, followed by updated public evidence and optional model enrichment. The pending status identifies incomplete updates. Answers are saved on the device before background account synchronization. Public evidence refreshed within two minutes can be reused automatically; source timestamps describe freshness. Company prefetch occurs during the interview and sends the same job/company context to the configured backend that Company View already uses.
+
+
+Email/password accounts store a salted scrypt hash in a separate credential table. Account exports never contain password hashes. Registration does not verify email ownership and automatic Google/password linking is disabled. Optional voice uses the browser's speech-recognition service after an explicit click and disclosure; that service may process audio remotely. ESCO requests contain skill labels only, not resumes, handles or interview answers. Technical interview attempts and grades are stored in account state and are deleted with the account.
+
+Microphone input starts only after a button click and confirmation. Live dictation uses the browser speech service. If unavailable, Record answer captures up to 60 seconds and, only after separate consent, sends audio through the authenticated backend to Google Gemini for transcription. The endpoint streams a maximum of 5 MiB into memory, validates the audio container and sends no audio to SQL or an on-disk upload spool. Recorded audio is discarded after the request; selected-language transcript text becomes the editable interview example. Browser/device permissions remain controlled by the user.
+
+Job skill-check choices, written answers, declared experience, selected project links and the optional experience example are retained in the authenticated account's interview memory until updated or the account is deleted. They survive logout and login. Newly analyzed jobs reuse applicable answers. Settings provides a voluntary review/update flow. Written alternatives are not automatically marked correct or incorrect. General profile preferences are saved with the completed interview, including when the student is still exploring roles.

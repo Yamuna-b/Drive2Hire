@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy>=2.0,<3
+psycopg[binary]>=3.2,<4
+pydantic
+python-dotenv
+pypdf
+pypdfium2>=4.30,<6
+httpx
+google-auth>=2.40,<3
+requests>=2.32,<3
+cryptography>=44,<51
+python-multipart
+
+alembic>=1.13,<2

@@ -1,0 +1,9 @@
+{
+  "build_snapshot_sha256": "",
+  "evaluation_scope": "classification_given_annotated_requirements",
+  "conditions": {
+    "resume_only": [],
+    "resume_projects": [],
+    "full_evidence": []
+  }
+}

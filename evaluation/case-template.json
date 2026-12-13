@@ -1,0 +1,30 @@
+{
+  "notice": "Blank case structure only. Replace nulls with actual authorised study records. Do not treat this template as an observed participant.",
+  "id": null,
+  "split": null,
+  "job_id": null,
+  "profile_id": null,
+  "jd": null,
+  "source_permission_record": null,
+  "profile_consent_record": null,
+  "items": [
+    {
+      "skill": null,
+      "evidence_refs": [],
+      "independent_labels": {},
+      "adjudication": {
+        "label": null,
+        "reviewer": null,
+        "reason": null
+      },
+      "category": null
+    }
+  ],
+  "job_title": null,
+  "candidate_evidence": {
+    "resume_text": null,
+    "project_evidence": "",
+    "github_evidence": "",
+    "coding_stats": {}
+  }
+}

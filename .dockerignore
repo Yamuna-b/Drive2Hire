@@ -1,0 +1,11 @@
+.git
+.env
+**/.env
+*.log
+.venv*
+.runtime*
+output
+tmp
+**/__pycache__
+*.docx
+.env.*

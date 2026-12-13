@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const source=fs.readFileSync('extension/content-scripts/job-page-extractor.js','utf8');
+const begin=source.indexOf('  function extractDescription('),end=source.indexOf('  function collectPageSkills(',begin);
+const own='Python and SQL required. Build backend services, write tests and maintain API integrations for this role.';
+const section={tagName:'SECTION',innerText:'About the job\n'+own,cloneNode(){return {innerHTML:'About the job\n'+own+'\nSimilar jobs\nUnrelated Rust Kubernetes job',querySelectorAll:()=>[]};}};
+const heading={innerText:'About the job',closest:selector=>selector==='section, article'?section:null};
+const root={querySelectorAll:()=>[heading]};const context=vm.createContext({document:{body:{}},pickLong:()=>'',stripMarkup:v=>v||'',textOf:n=>n.innerText||''});vm.runInContext(source.slice(begin,end),context);
+assert.equal(context.extractDescription(root,{}),own,'Heading-anchored job text excludes recommendations');
+assert.equal(context.extractDescription({querySelectorAll:()=>[]},{}),'','No full-page fallback without a description');
+assert.equal(context.extractDescription({querySelectorAll:()=>[heading,heading]},{}),'','Multiple matching job headings are ambiguous');
+const tour=fs.readFileSync('extension/side_panel/onboarding.js','utf8');assert(tour.includes("['Settings','#chk-coding-observation'"));assert(!tour.includes('setTimeout(()=>{index++'),'All tour guidance must wait for explicit Next');
+console.log('Heading-based LinkedIn extraction, recommendation boundary, ambiguity and onboarding-consent checks passed');
