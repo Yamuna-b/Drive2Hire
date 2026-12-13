@@ -7,10 +7,9 @@ services:
     envVars:
       - key: DATABASE_URL
         sync: false
-      - key: CORS_ORIGINS
-        sync: false
       - key: DB_CREATE_TABLES
         value: 'false'
 # Google sign-in stays disabled until a backend-only OAuth client is configured.
+# Add CORS_ORIGINS in the dashboard after the release extension ID is known.
 # Before starting this service, run `alembic upgrade head` against the target
 # database from a trusted local shell. No database resource is created here.
