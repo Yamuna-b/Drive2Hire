@@ -63,7 +63,7 @@ The root pytest configuration limits collection to `tests/`. Browser behavior ch
 
 Build the API image with `docker build -t drive2hire-api .`. The container listens on port `8000`; configure a PostgreSQL `DATABASE_URL`, run `python -m alembic upgrade head` against the target database, then use `/ready` as the service readiness probe. The local `compose.yaml` provides the development stack.
 
-**No public backend deployment is currently verified.** The Render blueprint and production Compose files are deployment configuration only; no hosted service, managed database, or production URL has been created. See [deployment notes](docs/deployment.md) before selecting a host. Do not claim a public deployment or put a demo link on a resume until the hosted `/health`, `/ready`, and extension-to-HTTPS flow have been checked.
+**Public API demo:** [drive2hire-api.onrender.com](https://drive2hire-api.onrender.com). Its [`/health`](https://drive2hire-api.onrender.com/health) and [`/ready`](https://drive2hire-api.onrender.com/ready) endpoints were verified against the deployed Neon PostgreSQL database. Render's free service may sleep between requests. The Chrome extension has not yet been verified against this hosted API; see [deployment notes](docs/deployment.md) for the release setup and remaining checks.
 
 ## Project map
 

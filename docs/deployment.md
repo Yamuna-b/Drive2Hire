@@ -1,6 +1,15 @@
 # Deployment guide — Render service + Neon Postgres
 
-The existing local `.env` and local PostgreSQL data remain in place. No public deployment or paid resource has been created. The recommended no-cost demo route is a Render free Docker web service with Neon Free PostgreSQL. Neon avoids Render Free Postgres's 30-day expiry; both providers still have limits that can change. Do not use free tiers for production student records without independent backups and a reviewed privacy plan.
+The existing local `.env` and local PostgreSQL data remain in place. The public demo backend is deployed as a Render free Docker web service using Neon Free PostgreSQL. Free tiers have limits and can change; do not use them for production student records without independent backups and a reviewed privacy plan.
+
+## Current public deployment
+
+- API: <https://drive2hire-api.onrender.com>
+- Health: <https://drive2hire-api.onrender.com/health> — verified `status: ok`, `database: connected`.
+- Readiness: <https://drive2hire-api.onrender.com/ready> — verified `ready: true`, `status: ok`, `database: connected`.
+- Render Blueprint: `drive2hire-api`, free Docker service, readiness probe `/ready`.
+- Database: Neon PostgreSQL on the `production` branch. The Render service holds its connection string as a secret; do not commit it or paste it into logs.
+- The first request after inactivity may take 50 seconds or more while Render wakes the free instance. The extension still requires a separately configured release build, exact CORS origin and browser end-to-end verification before claiming extension-to-hosted integration.
 
 ## Expected free-tier behavior
 
@@ -18,7 +27,7 @@ Gemini and optional Adzuna quotas/billing are independent; keep developer keys b
 - `deploy/compose.production.yaml` and Caddyfile: optional future self-hosted deployment; no public PostgreSQL port. This route requires a domain/server and is **not** the free provider-URL route.
 - `/health`: process/database status; `/ready`: 503 until PostgreSQL and all schema tables are ready. Configure the host readiness check to `/ready`.
 
-## Setup sequence
+## Original setup sequence (already completed for the deployment above)
 
 1. Create a Neon Free PostgreSQL project and retain its TLS connection string privately. Use `postgresql+psycopg://...?...sslmode=require`. Do not expose a local PostgreSQL port to the internet.
 2. Run migrations against that **new** target database from a trusted terminal with `DATABASE_URL` set in that process: `python -m alembic upgrade head`. Do not replace the working local `.env`. Migrations do not migrate local student records to hosting automatically.
@@ -29,10 +38,10 @@ Gemini and optional Adzuna quotas/billing are independent; keep developer keys b
 7. Keep one API worker while using the current process-local request limiter; a multi-worker deployment needs a shared rate-limit store. Monitor readiness, errors and database usage without logging tokens/resume bodies.
 8. Establish backups and test restoration before treating this as production. `deploy/backup.sh` exports a private pg_dump for self-hosting; managed hosting needs a separately scheduled export/retention/encryption policy. Free restore history is not a full backup policy.
 
-Public deployment remains **unverified** until all HTTPS and native extension checks pass.
+The HTTPS health and database-readiness checks are verified. Native Chrome extension-to-hosted API checks, OAuth, operational backups and production suitability remain unverified.
 
 ## Production separation and discovery worker update
 
 The production Compose file now reads ../.env.production, not the working local .env. Copy deploy/.env.production.example to the project-root .env.production and fill it locally only after choosing an approved deployment target. The populated file is gitignored. Keep PostgreSQL internal; only the HTTPS proxy exposes ports. The worker reuses the backend image/configuration, runs `python -m backend.opportunity_worker`, exposes no port and does not inherit the API HTTP health probe. Run migrations against the target database before starting API/worker. This prepares continuous discovery on a running host; it does not make a sleeping free web tier an always-on worker.
 
-Use `docker compose --env-file .env.production -f deploy/compose.production.yaml config --quiet` to validate without printing interpolated secrets. Do not run a plain config command into shared logs because it may expose resolved credentials. Resources, provider accounts and deployment have not been created by this file update. This self-hosted Compose example requires an approved hostname; the separate provider-issued HTTPS path still requires provider selection, account access, cost/limit review and endpoint testing.
+Use `docker compose --env-file .env.production -f deploy/compose.production.yaml config --quiet` to validate without printing interpolated secrets. Do not run a plain config command into shared logs because it may expose resolved credentials. This self-hosted Compose example requires a hostname and is separate from the deployed provider-issued HTTPS service.
